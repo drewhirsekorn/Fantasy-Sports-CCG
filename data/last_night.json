@@ -1,311 +1,383 @@
 {
- "date": "2026-11-26",
+ "date": "2026-11-27",
  "boards": {
-  "nfl_pass_yards": {
-   "sport": "NFL",
+  "nba_points": {
+   "sport": "NBA",
    "rows": [
     {
-     "player": "Caleb Williams",
-     "team": "CHI",
-     "opponent": "DET",
-     "value": 345.0,
-     "detail": "345 yards and 2 touchdowns for CHI against DET",
-     "game_id": "401873081",
-     "field": 6
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "UTAH",
+     "value": 36.0,
+     "detail": "36 points in 35 minutes for DEN against UTAH",
+     "game_id": "401909334",
+     "field": 233
     },
     {
-     "player": "Joe Milton",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 331.0,
-     "detail": "331 yards and 3 touchdowns for PHI against DAL",
-     "game_id": "401873080",
-     "field": 6
-    },
-    {
-     "player": "Jared Goff",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 313.0,
-     "detail": "313 yards and 1 touchdowns for DET against CHI",
-     "game_id": "401873081",
-     "field": 6
-    },
-    {
-     "player": "Dak Prescott",
+     "player": "Cooper Flagg",
      "team": "DAL",
-     "opponent": "PHI",
-     "value": 291.0,
-     "detail": "291 yards and 2 touchdowns for DAL against PHI",
-     "game_id": "401873080",
-     "field": 6
+     "opponent": "PHX",
+     "value": 34.0,
+     "detail": "34 points in 42 minutes for DAL against PHX",
+     "game_id": "401909332",
+     "field": 233
     },
     {
-     "player": "Patrick Mahomes",
-     "team": "KC",
-     "opponent": "BUF",
-     "value": 174.0,
-     "detail": "174 yards and 0 touchdowns for KC against BUF",
-     "game_id": "401873082",
-     "field": 6
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "BKN",
+     "value": 34.0,
+     "detail": "34 points in 36 minutes for TOR against BKN",
+     "game_id": "401909329",
+     "field": 233
     },
     {
-     "player": "Josh Allen",
-     "team": "BUF",
-     "opponent": "KC",
-     "value": 81.0,
-     "detail": "81 yards and 0 touchdowns for BUF against KC",
-     "game_id": "401873082",
-     "field": 6
+     "player": "Devin Booker",
+     "team": "PHX",
+     "opponent": "DAL",
+     "value": 31.0,
+     "detail": "31 points in 38 minutes for PHX against DAL",
+     "game_id": "401909332",
+     "field": 233
+    },
+    {
+     "player": "Luka Doncic",
+     "team": "LAL",
+     "opponent": "SA",
+     "value": 31.0,
+     "detail": "31 points in 39 minutes for LAL against SA",
+     "game_id": "401909333",
+     "field": 233
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "opponent": "MEM",
+     "value": 27.0,
+     "detail": "27 points in 37 minutes for MIN against MEM",
+     "game_id": "401909331",
+     "field": 233
+    },
+    {
+     "player": "Jalen Brunson",
+     "team": "NY",
+     "opponent": "MIA",
+     "value": 27.0,
+     "detail": "27 points in 40 minutes for NY against MIA",
+     "game_id": "401909326",
+     "field": 233
+    },
+    {
+     "player": "Deni Avdija",
+     "team": "POR",
+     "opponent": "GS",
+     "value": 26.0,
+     "detail": "26 points in 37 minutes for POR against GS",
+     "game_id": "401909336",
+     "field": 233
+    },
+    {
+     "player": "Stephon Castle",
+     "team": "SA",
+     "opponent": "LAL",
+     "value": 26.0,
+     "detail": "26 points in 36 minutes for SA against LAL",
+     "game_id": "401909333",
+     "field": 233
+    },
+    {
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "opponent": "NY",
+     "value": 25.0,
+     "detail": "25 points in 37 minutes for MIA against NY",
+     "game_id": "401909326",
+     "field": 233
     }
    ]
   },
-  "nfl_rush_yards": {
-   "sport": "NFL",
+  "nba_rebounds": {
+   "sport": "NBA",
    "rows": [
     {
-     "player": "Jahmyr Gibbs",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 205.0,
-     "detail": "205 yards on 21 carries for DET against CHI",
-     "game_id": "401873081",
-     "field": 21
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "opponent": "NY",
+     "value": 23.0,
+     "detail": "23 rebounds for MIA against NY",
+     "game_id": "401909326",
+     "field": 233
     },
     {
-     "player": "James Cook III",
-     "team": "BUF",
-     "opponent": "KC",
-     "value": 117.0,
-     "detail": "117 yards on 32 carries for BUF against KC",
-     "game_id": "401873082",
-     "field": 21
+     "player": "Neemias Queta",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 22.0,
+     "detail": "22 rebounds for BOS against ATL",
+     "game_id": "401909330",
+     "field": 233
     },
     {
-     "player": "Javonte Williams",
-     "team": "DAL",
+     "player": "Ivica Zubac",
+     "team": "IND",
      "opponent": "PHI",
-     "value": 101.0,
-     "detail": "101 yards on 29 carries for DAL against PHI",
-     "game_id": "401873080",
-     "field": 21
+     "value": 16.0,
+     "detail": "16 rebounds for IND against PHI",
+     "game_id": "401909328",
+     "field": 233
     },
     {
-     "player": "Emmett Johnson",
-     "team": "KC",
-     "opponent": "BUF",
-     "value": 72.0,
-     "detail": "72 yards on 17 carries for KC against BUF",
-     "game_id": "401873082",
-     "field": 21
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "LAL",
+     "value": 16.0,
+     "detail": "16 rebounds for SA against LAL",
+     "game_id": "401909333",
+     "field": 233
     },
     {
-     "player": "D'Andre Swift",
-     "team": "CHI",
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "opponent": "SA",
+     "value": 13.0,
+     "detail": "13 rebounds for LAL against SA",
+     "game_id": "401909333",
+     "field": 233
+    },
+    {
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "opponent": "GS",
+     "value": 12.0,
+     "detail": "12 rebounds for POR against GS",
+     "game_id": "401909336",
+     "field": 233
+    },
+    {
+     "player": "Jalen Johnson",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 12.0,
+     "detail": "12 rebounds for ATL against BOS",
+     "game_id": "401909330",
+     "field": 233
+    },
+    {
+     "player": "Myles Turner",
+     "team": "MIL",
      "opponent": "DET",
-     "value": 65.0,
-     "detail": "65 yards on 9 carries for CHI against DET",
-     "game_id": "401873081",
-     "field": 21
+     "value": 12.0,
+     "detail": "12 rebounds for MIL against DET",
+     "game_id": "401909327",
+     "field": 233
     },
     {
-     "player": "Salvon Ahmed",
-     "team": "CHI",
+     "player": "Yves Missi",
+     "team": "NO",
+     "opponent": "LAC",
+     "value": 12.0,
+     "detail": "12 rebounds for NO against LAC",
+     "game_id": "401909335",
+     "field": 233
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "team": "MIL",
      "opponent": "DET",
-     "value": 50.0,
-     "detail": "50 yards on 3 carries for CHI against DET",
-     "game_id": "401873081",
-     "field": 21
-    },
-    {
-     "player": "Will Shipley",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 46.0,
-     "detail": "46 yards on 10 carries for PHI against DAL",
-     "game_id": "401873080",
-     "field": 21
-    },
-    {
-     "player": "Josh Allen",
-     "team": "BUF",
-     "opponent": "KC",
-     "value": 43.0,
-     "detail": "43 yards on 7 carries for BUF against KC",
-     "game_id": "401873082",
-     "field": 21
-    },
-    {
-     "player": "Jashaun Corbin",
-     "team": "DAL",
-     "opponent": "PHI",
-     "value": 21.0,
-     "detail": "21 yards on 5 carries for DAL against PHI",
-     "game_id": "401873080",
-     "field": 21
-    },
-    {
-     "player": "Dak Prescott",
-     "team": "DAL",
-     "opponent": "PHI",
-     "value": 19.0,
-     "detail": "19 yards on 2 carries for DAL against PHI",
-     "game_id": "401873080",
-     "field": 21
+     "value": 11.0,
+     "detail": "11 rebounds for MIL against DET",
+     "game_id": "401909327",
+     "field": 233
     }
    ]
   },
-  "nfl_rec_yards": {
-   "sport": "NFL",
+  "nba_assists": {
+   "sport": "NBA",
    "rows": [
     {
-     "player": "DeVonta Smith",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 200.0,
-     "detail": "200 yards on 11 catches for PHI against DAL",
-     "game_id": "401873080",
-     "field": 49
+     "player": "Nikola Jokic",
+     "team": "DEN",
+     "opponent": "UTAH",
+     "value": 15.0,
+     "detail": "15 assists for DEN against UTAH",
+     "game_id": "401909334",
+     "field": 233
     },
     {
-     "player": "Amon-Ra St. Brown",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 146.0,
-     "detail": "146 yards on 7 catches for DET against CHI",
-     "game_id": "401873081",
-     "field": 49
+     "player": "Immanuel Quickley",
+     "team": "TOR",
+     "opponent": "BKN",
+     "value": 14.0,
+     "detail": "14 assists for TOR against BKN",
+     "game_id": "401909329",
+     "field": 233
     },
     {
-     "player": "CeeDee Lamb",
+     "player": "Jusuf Nurkic",
+     "team": "UTAH",
+     "opponent": "DEN",
+     "value": 11.0,
+     "detail": "11 assists for UTAH against DEN",
+     "game_id": "401909334",
+     "field": 233
+    },
+    {
+     "player": "Darius Garland",
+     "team": "LAC",
+     "opponent": "NO",
+     "value": 9.0,
+     "detail": "9 assists for LAC against NO",
+     "game_id": "401909335",
+     "field": 233
+    },
+    {
+     "player": "Davion Mitchell",
+     "team": "MIA",
+     "opponent": "NY",
+     "value": 9.0,
+     "detail": "9 assists for MIA against NY",
+     "game_id": "401909326",
+     "field": 233
+    },
+    {
+     "player": "Stephon Castle",
+     "team": "SA",
+     "opponent": "LAL",
+     "value": 9.0,
+     "detail": "9 assists for SA against LAL",
+     "game_id": "401909333",
+     "field": 233
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "opponent": "MEM",
+     "value": 8.0,
+     "detail": "8 assists for MIN against MEM",
+     "game_id": "401909331",
+     "field": 233
+    },
+    {
+     "player": "Cooper Flagg",
      "team": "DAL",
-     "opponent": "PHI",
-     "value": 134.0,
-     "detail": "134 yards on 7 catches for DAL against PHI",
-     "game_id": "401873080",
-     "field": 49
+     "opponent": "PHX",
+     "value": 8.0,
+     "detail": "8 assists for DAL against PHX",
+     "game_id": "401909332",
+     "field": 233
     },
     {
-     "player": "D'Andre Swift",
-     "team": "CHI",
-     "opponent": "DET",
-     "value": 97.0,
-     "detail": "97 yards on 7 catches for CHI against DET",
-     "game_id": "401873081",
-     "field": 49
-    },
-    {
-     "player": "Rome Odunze",
-     "team": "CHI",
-     "opponent": "DET",
-     "value": 87.0,
-     "detail": "87 yards on 6 catches for CHI against DET",
-     "game_id": "401873081",
-     "field": 49
-    },
-    {
-     "player": "Travis Kelce",
-     "team": "KC",
-     "opponent": "BUF",
-     "value": 71.0,
-     "detail": "71 yards on 4 catches for KC against BUF",
-     "game_id": "401873082",
-     "field": 49
-    },
-    {
-     "player": "Jameson Williams",
+     "player": "Elijah Harkless",
      "team": "DET",
-     "opponent": "CHI",
-     "value": 68.0,
-     "detail": "68 yards on 6 catches for DET against CHI",
-     "game_id": "401873081",
-     "field": 49
+     "opponent": "MIL",
+     "value": 8.0,
+     "detail": "8 assists for DET against MIL",
+     "game_id": "401909327",
+     "field": 233
     },
     {
-     "player": "George Pickens",
-     "team": "DAL",
-     "opponent": "PHI",
-     "value": 67.0,
-     "detail": "67 yards on 5 catches for DAL against PHI",
-     "game_id": "401873080",
-     "field": 49
-    },
-    {
-     "player": "Elijah Moore",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 57.0,
-     "detail": "57 yards on 3 catches for PHI against DAL",
-     "game_id": "401873080",
-     "field": 49
-    },
-    {
-     "player": "Makai Lemon",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 51.0,
-     "detail": "51 yards on 5 catches for PHI against DAL",
-     "game_id": "401873080",
-     "field": 49
+     "player": "Jalen Brunson",
+     "team": "NY",
+     "opponent": "MIA",
+     "value": 8.0,
+     "detail": "8 assists for NY against MIA",
+     "game_id": "401909326",
+     "field": 233
     }
    ]
   },
-  "nfl_pass_td": {
-   "sport": "NFL",
+  "nba_blocks": {
+   "sport": "NBA",
    "rows": [
     {
-     "player": "Joe Milton",
-     "team": "PHI",
-     "opponent": "DAL",
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "PHX",
+     "value": 4.0,
+     "detail": "4 blocks for DAL against PHX",
+     "game_id": "401909332",
+     "field": 233
+    },
+    {
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "opponent": "GS",
      "value": 3.0,
-     "detail": "3 touchdowns and 331 yards for PHI against DAL",
-     "game_id": "401873080",
-     "field": 6
+     "detail": "3 blocks for POR against GS",
+     "game_id": "401909336",
+     "field": 233
     },
     {
-     "player": "Caleb Williams",
-     "team": "CHI",
-     "opponent": "DET",
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "BKN",
+     "value": 3.0,
+     "detail": "3 blocks for TOR against BKN",
+     "game_id": "401909329",
+     "field": 233
+    },
+    {
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "opponent": "NY",
      "value": 2.0,
-     "detail": "2 touchdowns and 345 yards for CHI against DET",
-     "game_id": "401873081",
-     "field": 6
+     "detail": "2 blocks for MIA against NY",
+     "game_id": "401909326",
+     "field": 233
     },
     {
-     "player": "Dak Prescott",
-     "team": "DAL",
-     "opponent": "PHI",
+     "player": "Cam Spencer",
+     "team": "MEM",
+     "opponent": "MIN",
      "value": 2.0,
-     "detail": "2 touchdowns and 291 yards for DAL against PHI",
-     "game_id": "401873080",
-     "field": 6
+     "detail": "2 blocks for MEM against MIN",
+     "game_id": "401909331",
+     "field": 233
     },
     {
-     "player": "Jared Goff",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 1.0,
-     "detail": "1 touchdowns and 313 yards for DET against CHI",
-     "game_id": "401873081",
-     "field": 6
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "opponent": "MIN",
+     "value": 2.0,
+     "detail": "2 blocks for MEM against MIN",
+     "game_id": "401909331",
+     "field": 233
     },
     {
-     "player": "Josh Allen",
-     "team": "BUF",
-     "opponent": "KC",
-     "value": 0.0,
-     "detail": "0 touchdowns and 81 yards for BUF against KC",
-     "game_id": "401873082",
-     "field": 6
+     "player": "Day'Ron Sharpe",
+     "team": "BKN",
+     "opponent": "TOR",
+     "value": 2.0,
+     "detail": "2 blocks for BKN against TOR",
+     "game_id": "401909329",
+     "field": 233
     },
     {
-     "player": "Patrick Mahomes",
-     "team": "KC",
-     "opponent": "BUF",
-     "value": 0.0,
-     "detail": "0 touchdowns and 174 yards for KC against BUF",
-     "game_id": "401873082",
-     "field": 6
+     "player": "Dominick Barlow",
+     "team": "PHI",
+     "opponent": "IND",
+     "value": 2.0,
+     "detail": "2 blocks for PHI against IND",
+     "game_id": "401909328",
+     "field": 233
+    },
+    {
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "opponent": "MEM",
+     "value": 2.0,
+     "detail": "2 blocks for MIN against MEM",
+     "game_id": "401909331",
+     "field": 233
+    },
+    {
+     "player": "Jalen Johnson",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 2.0,
+     "detail": "2 blocks for ATL against BOS",
+     "game_id": "401909330",
+     "field": 233
     }
    ]
   },
@@ -313,94 +385,94 @@
    "sport": "NFL",
    "rows": [
     {
-     "player": "Nick Bolton",
-     "team": "KC",
-     "opponent": "BUF",
-     "value": 14.0,
-     "detail": "14 tackles for KC against BUF",
-     "game_id": "401873082",
-     "field": 128
+     "player": "Alex Singleton",
+     "team": "DEN",
+     "opponent": "PIT",
+     "value": 13.0,
+     "detail": "13 tackles for DEN against PIT",
+     "game_id": "401873083",
+     "field": 44
     },
     {
-     "player": "Jeremiah Trotter Jr.",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 12.0,
-     "detail": "12 tackles for PHI against DAL",
-     "game_id": "401873080",
-     "field": 128
-    },
-    {
-     "player": "Cam Lewis",
-     "team": "CHI",
-     "opponent": "DET",
-     "value": 10.0,
-     "detail": "10 tackles for CHI against DET",
-     "game_id": "401873081",
-     "field": 128
-    },
-    {
-     "player": "Byron Young",
-     "team": "PHI",
-     "opponent": "DAL",
-     "value": 9.0,
-     "detail": "9 tackles for PHI against DAL",
-     "game_id": "401873080",
-     "field": 128
-    },
-    {
-     "player": "Drue Tranquill",
-     "team": "KC",
-     "opponent": "BUF",
+     "player": "Payton Wilson",
+     "team": "PIT",
+     "opponent": "DEN",
      "value": 8.0,
-     "detail": "8 tackles for KC against BUF",
-     "game_id": "401873082",
-     "field": 128
+     "detail": "8 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
     },
     {
-     "player": "Jihaad Campbell",
-     "team": "PHI",
-     "opponent": "DAL",
+     "player": "Talanoa Hufanga",
+     "team": "DEN",
+     "opponent": "PIT",
      "value": 8.0,
-     "detail": "8 tackles for PHI against DAL",
-     "game_id": "401873080",
-     "field": 128
+     "detail": "8 tackles for DEN against PIT",
+     "game_id": "401873083",
+     "field": 44
     },
     {
-     "player": "Dillon Thieneman",
-     "team": "CHI",
-     "opponent": "DET",
+     "player": "Zach Allen",
+     "team": "DEN",
+     "opponent": "PIT",
      "value": 7.0,
-     "detail": "7 tackles for CHI against DET",
-     "game_id": "401873081",
-     "field": 128
+     "detail": "7 tackles for DEN against PIT",
+     "game_id": "401873083",
+     "field": 44
     },
     {
-     "player": "Kerby Joseph",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 7.0,
-     "detail": "7 tackles for DET against CHI",
-     "game_id": "401873081",
-     "field": 128
-    },
-    {
-     "player": "Malcolm Rodriguez",
-     "team": "DET",
-     "opponent": "CHI",
-     "value": 7.0,
-     "detail": "7 tackles for DET against CHI",
-     "game_id": "401873081",
-     "field": 128
-    },
-    {
-     "player": "Alohi Gilman",
-     "team": "KC",
-     "opponent": "BUF",
+     "player": "Jaquan Brisker",
+     "team": "PIT",
+     "opponent": "DEN",
      "value": 6.0,
-     "detail": "6 tackles for KC against BUF",
-     "game_id": "401873082",
-     "field": 128
+     "detail": "6 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
+    },
+    {
+     "player": "Robert Spears-Jennings",
+     "team": "PIT",
+     "opponent": "DEN",
+     "value": 6.0,
+     "detail": "6 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
+    },
+    {
+     "player": "Jamel Dean",
+     "team": "PIT",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
+    },
+    {
+     "player": "Nick Herbig",
+     "team": "PIT",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
+    },
+    {
+     "player": "Patrick Queen",
+     "team": "PIT",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
+    },
+    {
+     "player": "T.J. Watt",
+     "team": "PIT",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 tackles for PIT against DEN",
+     "game_id": "401873083",
+     "field": 44
     }
    ]
   }
