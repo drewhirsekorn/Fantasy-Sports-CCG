@@ -18,7 +18,7 @@
    },
    {
     "from": "2025-01-01",
-    "through": "2026-11-29",
+    "through": "2026-11-30",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -62,7 +62,7 @@
    },
    {
     "from": "2023-10-01",
-    "through": "2026-11-29",
+    "through": "2026-11-30",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -96,7 +96,7 @@
    },
    {
     "from": "2023-09-01",
-    "through": "2026-11-29",
+    "through": "2026-11-30",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -73284,6 +73284,59 @@
     "carries": 27.0
    },
    "source": "espn:401873084"
+  },
+  {
+   "feat": "nba_6_steals",
+   "sport": "NBA",
+   "date": "2026-11-30",
+   "player": "Devin Vassell",
+   "player_id": "4395630",
+   "team": "SA",
+   "opponent": "MIL",
+   "value": 6.0,
+   "line": {
+    "minutes": 36.0,
+    "points": 17.0,
+    "rebounds": 4.0,
+    "assists": 9.0,
+    "steals": 6.0,
+    "blocks": 2.0,
+    "threes": 5.0,
+    "fgm": 5.0
+   },
+   "source": "espn:401910066"
+  },
+  {
+   "feat": "nfl_150_rec_yards",
+   "sport": "NFL",
+   "date": "2026-11-30",
+   "player": "Jalen Coker",
+   "player_id": "4695883",
+   "team": "CAR",
+   "opponent": "TB",
+   "value": 162.0,
+   "line": {
+    "rec_yards": 162.0,
+    "rec_td": 1.0,
+    "receptions": 6.0
+   },
+   "source": "espn:401873094"
+  },
+  {
+   "feat": "nfl_150_rush_yards",
+   "sport": "NFL",
+   "date": "2026-11-30",
+   "player": "Chuba Hubbard",
+   "player_id": "4241416",
+   "team": "CAR",
+   "opponent": "TB",
+   "value": 198.0,
+   "line": {
+    "rush_yards": 198.0,
+    "rush_td": 3.0,
+    "carries": 25.0
+   },
+   "source": "espn:401873094"
   }
  ]
 }
