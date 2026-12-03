@@ -29,6 +29,20 @@
      "mlb_no_hitter",
      "mlb_shutout"
     ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
+    "feats": [
+     "mlb_12_k",
+     "mlb_15_k",
+     "mlb_3_hr",
+     "mlb_5_hits",
+     "mlb_5_rbi",
+     "mlb_7_rbi",
+     "mlb_no_hitter",
+     "mlb_shutout"
+    ]
    }
   ],
   "NBA": [
@@ -73,6 +87,20 @@
      "nba_5_blocks",
      "nba_6_steals"
     ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
+    "feats": [
+     "nba_10_threes",
+     "nba_20_assists",
+     "nba_25_rebounds",
+     "nba_40_10_10",
+     "nba_40_points",
+     "nba_50_points",
+     "nba_5_blocks",
+     "nba_6_steals"
+    ]
    }
   ],
   "NFL": [
@@ -97,6 +125,24 @@
    {
     "from": "2023-09-01",
     "through": "2026-11-30",
+    "feats": [
+     "nfl_150_rec_yards",
+     "nfl_150_rush_yards",
+     "nfl_200_rec_yards",
+     "nfl_200_rush_yards",
+     "nfl_3_picks",
+     "nfl_3_sacks",
+     "nfl_400_pass_yards",
+     "nfl_450_pass_yards",
+     "nfl_4_pass_td",
+     "nfl_4_rush_td",
+     "nfl_4_sacks",
+     "nfl_6_pass_td"
+    ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -73337,6 +73383,69 @@
     "carries": 25.0
    },
    "source": "espn:401873094"
+  },
+  {
+   "feat": "nba_40_10_10",
+   "sport": "NBA",
+   "date": "2026-12-02",
+   "player": "Luka Doncic",
+   "player_id": "3945274",
+   "team": "LAL",
+   "opponent": "NO",
+   "value": 45.0,
+   "line": {
+    "minutes": 38.0,
+    "points": 45.0,
+    "rebounds": 12.0,
+    "assists": 11.0,
+    "steals": 5.0,
+    "blocks": 1.0,
+    "threes": 7.0,
+    "fgm": 13.0
+   },
+   "source": "espn:401910081"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-02",
+   "player": "Luka Doncic",
+   "player_id": "3945274",
+   "team": "LAL",
+   "opponent": "NO",
+   "value": 45.0,
+   "line": {
+    "minutes": 38.0,
+    "points": 45.0,
+    "rebounds": 12.0,
+    "assists": 11.0,
+    "steals": 5.0,
+    "blocks": 1.0,
+    "threes": 7.0,
+    "fgm": 13.0
+   },
+   "source": "espn:401910081"
+  },
+  {
+   "feat": "nba_5_blocks",
+   "sport": "NBA",
+   "date": "2026-12-02",
+   "player": "Zion Williamson",
+   "player_id": "4395628",
+   "team": "NO",
+   "opponent": "LAL",
+   "value": 5.0,
+   "line": {
+    "minutes": 35.0,
+    "points": 18.0,
+    "rebounds": 5.0,
+    "assists": 5.0,
+    "steals": 1.0,
+    "blocks": 5.0,
+    "threes": 0.0,
+    "fgm": 8.0
+   },
+   "source": "espn:401910081"
   }
  ]
 }

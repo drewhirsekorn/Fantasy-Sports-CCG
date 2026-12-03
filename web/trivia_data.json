@@ -1,80 +1,72 @@
 {
  "version": 1,
- "date": "2026-12-01",
- "stamp": "ff55a363ab0e",
- "source_date": "2026-11-30",
- "opens": "2026-12-01T07:00:00-05:00",
+ "date": "2026-12-03",
+ "stamp": "8e0711642641",
+ "source_date": "2026-12-02",
+ "opens": "2026-12-03T07:00:00-05:00",
  "questions": [
   {
-   "kind": "last_before",
+   "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Devin Vassell came up with 6 steals for SA yesterday.",
-   "prompt": "Before Devin Vassell, who was the last NBA player with six steals in a game?",
+   "setup": "Last night's box scores list 229 players.",
+   "prompt": "Who had the most assists in the NBA last night?",
    "options": [
-    "Kelly Oubre Jr.",
-    "Jeremiah Fears",
-    "John Starks",
-    "Herbert Jones"
+    "Nikola Jokic",
+    "Andrew Nembhard",
+    "Braden Smith",
+    "Jalen Brunson"
    ],
    "answer": 1,
-   "explain": "Jeremiah Fears \u2014 6 steals for NO on November 29, 2026, 1 days earlier.",
+   "explain": "Andrew Nembhard \u2014 12 assists for IND against ATL.",
    "links": [
     {
-     "label": "November 30, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910066"
-    },
-    {
-     "label": "November 29, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910058"
+     "label": "December 2, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910085"
     }
    ],
-   "id": "2026-12-01-1"
-  },
-  {
-   "kind": "last_before",
-   "sport": "NFL",
-   "setup": "Chuba Hubbard ran for 198 yards for CAR yesterday.",
-   "prompt": "Before Chuba Hubbard, who was the last NFL player to rush for 150 yards?",
-   "options": [
-    "Bijan Robinson",
-    "Domanick Williams",
-    "Blake Corum",
-    "Najeh Davenport"
-   ],
-   "answer": 0,
-   "explain": "Bijan Robinson \u2014 151 yards for ATL on November 29, 2026, 1 days earlier.",
-   "links": [
-    {
-     "label": "November 30, 2026 box score",
-     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873094"
-    },
-    {
-     "label": "November 29, 2026 box score",
-     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873084"
-    }
-   ],
-   "id": "2026-12-01-2"
+   "id": "2026-12-03-1"
   },
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 148 players.",
-   "prompt": "Who scored the most in the NBA last night?",
+   "setup": "Last night's box scores list 229 players.",
+   "prompt": "Who grabbed the most rebounds in the NBA last night?",
    "options": [
-    "Stephon Castle",
-    "Shai Gilgeous-Alexander",
-    "Darius Acuff Jr.",
-    "Zion Williamson"
+    "Brook Lopez",
+    "Jaden McDaniels",
+    "Adem Bona",
+    "Kel'el Ware"
    ],
-   "answer": 3,
-   "explain": "Zion Williamson \u2014 34 points in 38 minutes for NO against SAC.",
+   "answer": 2,
+   "explain": "Adem Bona \u2014 15 rebounds for PHI against DEN.",
    "links": [
     {
-     "label": "November 30, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910067"
+     "label": "December 2, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910077"
     }
    ],
-   "id": "2026-12-01-3"
+   "id": "2026-12-03-2"
+  },
+  {
+   "kind": "led_the_night",
+   "sport": "NBA",
+   "setup": "Last night's box scores list 229 players.",
+   "prompt": "Who blocked the most shots in the NBA last night?",
+   "options": [
+    "Zion Williamson",
+    "Tacko Fall",
+    "Aday Mara",
+    "Adou Thiero"
+   ],
+   "answer": 0,
+   "explain": "Zion Williamson \u2014 5 blocks for NO against LAL.",
+   "links": [
+    {
+     "label": "December 2, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910081"
+    }
+   ],
+   "id": "2026-12-03-3"
   }
  ],
  "coverage": {
@@ -96,6 +88,20 @@
    {
     "from": "2025-01-01",
     "through": "2026-11-30",
+    "feats": [
+     "mlb_12_k",
+     "mlb_15_k",
+     "mlb_3_hr",
+     "mlb_5_hits",
+     "mlb_5_rbi",
+     "mlb_7_rbi",
+     "mlb_no_hitter",
+     "mlb_shutout"
+    ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -150,6 +156,20 @@
      "nba_5_blocks",
      "nba_6_steals"
     ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
+    "feats": [
+     "nba_10_threes",
+     "nba_20_assists",
+     "nba_25_rebounds",
+     "nba_40_10_10",
+     "nba_40_points",
+     "nba_50_points",
+     "nba_5_blocks",
+     "nba_6_steals"
+    ]
    }
   ],
   "NFL": [
@@ -188,9 +208,27 @@
      "nfl_4_sacks",
      "nfl_6_pass_td"
     ]
+   },
+   {
+    "from": "2026-12-02",
+    "through": "2026-12-02",
+    "feats": [
+     "nfl_150_rec_yards",
+     "nfl_150_rush_yards",
+     "nfl_200_rec_yards",
+     "nfl_200_rush_yards",
+     "nfl_3_picks",
+     "nfl_3_sacks",
+     "nfl_400_pass_yards",
+     "nfl_450_pass_yards",
+     "nfl_4_pass_td",
+     "nfl_4_rush_td",
+     "nfl_4_sacks",
+     "nfl_6_pass_td"
+    ]
    }
   ]
  },
- "built_at": "2026-12-02T08:34:59Z",
- "closes": "2026-12-02T07:00:00-05:00"
+ "built_at": "2026-12-03T13:10:53Z",
+ "closes": "2026-12-04T07:00:00-05:00"
 }

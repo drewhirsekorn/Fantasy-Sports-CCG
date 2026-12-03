@@ -1,98 +1,98 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "boards": {
   "nba_points": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Zion Williamson",
-     "team": "NO",
-     "opponent": "SAC",
-     "value": 34.0,
-     "detail": "34 points in 38 minutes for NO against SAC",
-     "game_id": "401910067",
-     "field": 148
-    },
-    {
-     "player": "John Collins",
-     "team": "DET",
-     "opponent": "DEN",
-     "value": 33.0,
-     "detail": "33 points in 30 minutes for DET against DEN",
-     "game_id": "401910062",
-     "field": 148
-    },
-    {
-     "player": "Coby White",
-     "team": "CHA",
-     "opponent": "WSH",
-     "value": 32.0,
-     "detail": "32 points in 31 minutes for CHA against WSH",
-     "game_id": "401910061",
-     "field": 148
-    },
-    {
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
+     "player": "Luka Doncic",
+     "team": "LAL",
      "opponent": "NO",
-     "value": 32.0,
-     "detail": "32 points in 40 minutes for SAC against NO",
-     "game_id": "401910067",
-     "field": 148
+     "value": 45.0,
+     "detail": "45 points in 38 minutes for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "PHI",
+     "value": 39.0,
+     "detail": "39 points in 36 minutes for DEN against PHI",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "team": "BKN",
+     "opponent": "OKC",
+     "value": 35.0,
+     "detail": "35 points in 41 minutes for BKN against OKC",
+     "game_id": "401910082",
+     "field": 229
+    },
+    {
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "TOR",
+     "value": 34.0,
+     "detail": "34 points in 35 minutes for SA against TOR",
+     "game_id": "401910088",
+     "field": 229
     },
     {
      "player": "Shai Gilgeous-Alexander",
      "team": "OKC",
      "opponent": "BKN",
+     "value": 33.0,
+     "detail": "33 points in 36 minutes for OKC against BKN",
+     "game_id": "401910082",
+     "field": 229
+    },
+    {
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "opponent": "LAC",
+     "value": 32.0,
+     "detail": "32 points in 25 minutes for MIN against LAC",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Devin Booker",
+     "team": "PHX",
+     "opponent": "SAC",
      "value": 31.0,
-     "detail": "31 points in 36 minutes for OKC against BKN",
-     "game_id": "401910063",
-     "field": 148
+     "detail": "31 points in 35 minutes for PHX against SAC",
+     "game_id": "401910083",
+     "field": 229
     },
     {
-     "player": "Nikola Jokic",
-     "team": "DEN",
-     "opponent": "DET",
+     "player": "Dylan Harper",
+     "team": "SA",
+     "opponent": "TOR",
+     "value": 31.0,
+     "detail": "31 points in 30 minutes for SA against TOR",
+     "game_id": "401910088",
+     "field": 229
+    },
+    {
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "opponent": "MIN",
+     "value": 29.0,
+     "detail": "29 points in 29 minutes for LAC against MIN",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "ORL",
      "value": 28.0,
-     "detail": "28 points in 36 minutes for DEN against DET",
-     "game_id": "401910062",
-     "field": 148
-    },
-    {
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "opponent": "LAL",
-     "value": 27.0,
-     "detail": "27 points in 36 minutes for HOU against LAL",
-     "game_id": "401910064",
-     "field": 148
-    },
-    {
-     "player": "Julian Champagnie",
-     "team": "SA",
-     "opponent": "MIL",
-     "value": 27.0,
-     "detail": "27 points in 35 minutes for SA against MIL",
-     "game_id": "401910066",
-     "field": 148
-    },
-    {
-     "player": "Stephon Castle",
-     "team": "SA",
-     "opponent": "MIL",
-     "value": 27.0,
-     "detail": "27 points in 36 minutes for SA against MIL",
-     "game_id": "401910066",
-     "field": 148
-    },
-    {
-     "player": "Luka Doncic",
-     "team": "LAL",
-     "opponent": "HOU",
-     "value": 26.0,
-     "detail": "26 points in 37 minutes for LAL against HOU",
-     "game_id": "401910064",
-     "field": 148
+     "detail": "28 points in 40 minutes for DAL against ORL",
+     "game_id": "401910079",
+     "field": 229
     }
    ]
   },
@@ -100,325 +100,379 @@
    "sport": "NBA",
    "rows": [
     {
-     "player": "Nikola Jokic",
-     "team": "DEN",
-     "opponent": "DET",
-     "value": 18.0,
-     "detail": "18 rebounds for DEN against DET",
-     "game_id": "401910062",
-     "field": 148
-    },
-    {
-     "player": "Isaiah Hartenstein",
-     "team": "OKC",
-     "opponent": "BKN",
-     "value": 13.0,
-     "detail": "13 rebounds for OKC against BKN",
-     "game_id": "401910063",
-     "field": 148
-    },
-    {
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "opponent": "HOU",
-     "value": 12.0,
-     "detail": "12 rebounds for LAL against HOU",
-     "game_id": "401910064",
-     "field": 148
-    },
-    {
-     "player": "Zion Williamson",
-     "team": "NO",
-     "opponent": "SAC",
-     "value": 12.0,
-     "detail": "12 rebounds for NO against SAC",
-     "game_id": "401910067",
-     "field": 148
-    },
-    {
-     "player": "DeAndre Jordan",
-     "team": "NO",
-     "opponent": "SAC",
-     "value": 11.0,
-     "detail": "11 rebounds for NO against SAC",
-     "game_id": "401910067",
-     "field": 148
-    },
-    {
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "opponent": "LAL",
-     "value": 11.0,
-     "detail": "11 rebounds for HOU against LAL",
-     "game_id": "401910064",
-     "field": 148
+     "player": "Adem Bona",
+     "team": "PHI",
+     "opponent": "DEN",
+     "value": 15.0,
+     "detail": "15 rebounds for PHI against DEN",
+     "game_id": "401910077",
+     "field": 229
     },
     {
      "player": "Kel'el Ware",
      "team": "MIL",
-     "opponent": "SA",
-     "value": 11.0,
-     "detail": "11 rebounds for MIL against SA",
-     "game_id": "401910066",
-     "field": 148
+     "opponent": "NY",
+     "value": 13.0,
+     "detail": "13 rebounds for MIL against NY",
+     "game_id": "401910080",
+     "field": 229
     },
     {
-     "player": "Stephon Castle",
-     "team": "SA",
-     "opponent": "MIL",
-     "value": 11.0,
-     "detail": "11 rebounds for SA against MIL",
-     "game_id": "401910066",
-     "field": 148
-    },
-    {
-     "player": "Trevon Brazile",
+     "player": "Nikola Jokic",
      "team": "DEN",
-     "opponent": "DET",
+     "opponent": "PHI",
+     "value": 13.0,
+     "detail": "13 rebounds for DEN against PHI",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Franz Wagner",
+     "team": "ORL",
+     "opponent": "DAL",
+     "value": 12.0,
+     "detail": "12 rebounds for ORL against DAL",
+     "game_id": "401910079",
+     "field": 229
+    },
+    {
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "opponent": "LAC",
+     "value": 12.0,
+     "detail": "12 rebounds for MIN against LAC",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Joan Beringer",
+     "team": "MIN",
+     "opponent": "LAC",
+     "value": 12.0,
+     "detail": "12 rebounds for MIN against LAC",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Luka Doncic",
+     "team": "LAL",
+     "opponent": "NO",
+     "value": 12.0,
+     "detail": "12 rebounds for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "OG Anunoby",
+     "team": "NY",
+     "opponent": "MIL",
+     "value": 12.0,
+     "detail": "12 rebounds for NY against MIL",
+     "game_id": "401910080",
+     "field": 229
+    },
+    {
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "opponent": "MIN",
      "value": 11.0,
-     "detail": "11 rebounds for DEN against DET",
-     "game_id": "401910062",
-     "field": 148
+     "detail": "11 rebounds for LAC against MIN",
+     "game_id": "401910084",
+     "field": 229
     },
     {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "CHA",
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "OKC",
+     "value": 11.0,
+     "detail": "11 rebounds for BKN against OKC",
+     "game_id": "401910082",
+     "field": 229
+    }
+   ]
+  },
+  "nba_assists": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Andrew Nembhard",
+     "team": "IND",
+     "opponent": "ATL",
+     "value": 12.0,
+     "detail": "12 assists for IND against ATL",
+     "game_id": "401910085",
+     "field": 229
+    },
+    {
+     "player": "Braden Smith",
+     "team": "IND",
+     "opponent": "ATL",
+     "value": 11.0,
+     "detail": "11 assists for IND against ATL",
+     "game_id": "401910085",
+     "field": 229
+    },
+    {
+     "player": "Luka Doncic",
+     "team": "LAL",
+     "opponent": "NO",
+     "value": 11.0,
+     "detail": "11 assists for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "Nikola Jokic",
+     "team": "DEN",
+     "opponent": "PHI",
+     "value": 11.0,
+     "detail": "11 assists for DEN against PHI",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "ORL",
      "value": 10.0,
-     "detail": "10 rebounds for WSH against CHA",
-     "game_id": "401910061",
-     "field": 148
-    }
-   ]
-  },
-  "nfl_rush_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Chuba Hubbard",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 198.0,
-     "detail": "198 yards on 25 carries for CAR against TB",
-     "game_id": "401873094",
-     "field": 4
+     "detail": "10 assists for DAL against ORL",
+     "game_id": "401910079",
+     "field": 229
     },
     {
-     "player": "Bucky Irving",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 144.0,
-     "detail": "144 yards on 15 carries for TB against CAR",
-     "game_id": "401873094",
-     "field": 4
-    },
-    {
-     "player": "Baker Mayfield",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 20.0,
-     "detail": "20 yards on 2 carries for TB against CAR",
-     "game_id": "401873094",
-     "field": 4
-    },
-    {
-     "player": "Trevor Etienne",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": -3.0,
-     "detail": "-3 yards on 2 carries for CAR against TB",
-     "game_id": "401873094",
-     "field": 4
-    }
-   ]
-  },
-  "nfl_rec_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Jalen Coker",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 162.0,
-     "detail": "162 yards on 6 catches for CAR against TB",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Tetairoa McMillan",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 77.0,
-     "detail": "77 yards on 6 catches for CAR against TB",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Emeka Egbuka",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 74.0,
-     "detail": "74 yards on 7 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Cade Otton",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 60.0,
-     "detail": "60 yards on 5 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Ted Hurst III",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 46.0,
-     "detail": "46 yards on 3 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Chris Godwin Jr.",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 39.0,
-     "detail": "39 yards on 5 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Bauer Sharp",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 36.0,
-     "detail": "36 yards on 3 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Kenny Gainwell",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 23.0,
-     "detail": "23 yards on 4 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Tez Johnson",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 23.0,
-     "detail": "23 yards on 1 catches for TB against CAR",
-     "game_id": "401873094",
-     "field": 16
-    },
-    {
-     "player": "Chuba Hubbard",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 22.0,
-     "detail": "22 yards on 4 catches for CAR against TB",
-     "game_id": "401873094",
-     "field": 16
-    }
-   ]
-  },
-  "nfl_tackles": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Josiah Trotter",
-     "team": "TB",
-     "opponent": "CAR",
+     "player": "Jeremiah Fears",
+     "team": "NO",
+     "opponent": "LAL",
      "value": 10.0,
-     "detail": "10 tackles for TB against CAR",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "10 assists for NO against LAL",
+     "game_id": "401910081",
+     "field": 229
     },
     {
-     "player": "Tyrel Dodson",
-     "team": "CAR",
-     "opponent": "TB",
+     "player": "Jalen Brunson",
+     "team": "NY",
+     "opponent": "MIL",
      "value": 9.0,
-     "detail": "9 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "9 assists for NY against MIL",
+     "game_id": "401910080",
+     "field": 229
     },
     {
-     "player": "Will Lee III",
-     "team": "CAR",
-     "opponent": "TB",
+     "player": "Jamal Shead",
+     "team": "TOR",
+     "opponent": "SA",
+     "value": 9.0,
+     "detail": "9 assists for TOR against SA",
+     "game_id": "401910088",
+     "field": 229
+    },
+    {
+     "player": "Anthony Black",
+     "team": "ORL",
+     "opponent": "DAL",
      "value": 8.0,
-     "detail": "8 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "8 assists for ORL against DAL",
+     "game_id": "401910079",
+     "field": 229
     },
     {
-     "player": "Jacob Parrish",
-     "team": "TB",
-     "opponent": "CAR",
+     "player": "Darius Garland",
+     "team": "LAC",
+     "opponent": "MIN",
+     "value": 8.0,
+     "detail": "8 assists for LAC against MIN",
+     "game_id": "401910084",
+     "field": 229
+    }
+   ]
+  },
+  "nba_threes": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "opponent": "LAC",
+     "value": 8.0,
+     "detail": "8 threes and 32 points for MIN against LAC",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Desmond Bane",
+     "team": "ORL",
+     "opponent": "DAL",
      "value": 7.0,
-     "detail": "7 tackles for TB against CAR",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "7 threes and 22 points for ORL against DAL",
+     "game_id": "401910079",
+     "field": 229
     },
     {
-     "player": "Devin Lloyd",
-     "team": "CAR",
-     "opponent": "TB",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "PHI",
+     "value": 7.0,
+     "detail": "7 threes and 39 points for DEN against PHI",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Luka Doncic",
+     "team": "LAL",
+     "opponent": "NO",
+     "value": 7.0,
+     "detail": "7 threes and 45 points for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "Tristan da Silva",
+     "team": "ORL",
+     "opponent": "DAL",
+     "value": 7.0,
+     "detail": "7 threes and 23 points for ORL against DAL",
+     "game_id": "401910079",
+     "field": 229
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "team": "BKN",
+     "opponent": "OKC",
      "value": 6.0,
-     "detail": "6 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "6 threes and 35 points for BKN against OKC",
+     "game_id": "401910082",
+     "field": 229
     },
     {
-     "player": "Tre'von Moehrig",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 6.0,
-     "detail": "6 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
-    },
-    {
-     "player": "Tykee Smith",
-     "team": "TB",
-     "opponent": "CAR",
-     "value": 6.0,
-     "detail": "6 tackles for TB against CAR",
-     "game_id": "401873094",
-     "field": 47
-    },
-    {
-     "player": "Zakee Wheatley",
-     "team": "CAR",
-     "opponent": "TB",
-     "value": 6.0,
-     "detail": "6 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
-    },
-    {
-     "player": "Chau Smith-Wade",
-     "team": "CAR",
-     "opponent": "TB",
+     "player": "Josh Hart",
+     "team": "NY",
+     "opponent": "MIL",
      "value": 5.0,
-     "detail": "5 tackles for CAR against TB",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "5 threes and 17 points for NY against MIL",
+     "game_id": "401910080",
+     "field": 229
     },
     {
-     "player": "Zyon McCollum",
-     "team": "TB",
-     "opponent": "CAR",
+     "player": "Mikel Brown Jr.",
+     "team": "BKN",
+     "opponent": "OKC",
      "value": 5.0,
-     "detail": "5 tackles for TB against CAR",
-     "game_id": "401873094",
-     "field": 47
+     "detail": "5 threes and 24 points for BKN against OKC",
+     "game_id": "401910082",
+     "field": 229
+    },
+    {
+     "player": "VJ Edgecombe",
+     "team": "PHI",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 threes and 26 points for PHI against DEN",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Ziaire Williams",
+     "team": "LAL",
+     "opponent": "NO",
+     "value": 5.0,
+     "detail": "5 threes and 20 points for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    }
+   ]
+  },
+  "nba_blocks": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Zion Williamson",
+     "team": "NO",
+     "opponent": "LAL",
+     "value": 5.0,
+     "detail": "5 blocks for NO against LAL",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "Derik Queen",
+     "team": "NO",
+     "opponent": "LAL",
+     "value": 3.0,
+     "detail": "3 blocks for NO against LAL",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "OG Anunoby",
+     "team": "NY",
+     "opponent": "MIL",
+     "value": 3.0,
+     "detail": "3 blocks for NY against MIL",
+     "game_id": "401910080",
+     "field": 229
+    },
+    {
+     "player": "Tacko Fall",
+     "team": "PHI",
+     "opponent": "DEN",
+     "value": 3.0,
+     "detail": "3 blocks for PHI against DEN",
+     "game_id": "401910077",
+     "field": 229
+    },
+    {
+     "player": "Aday Mara",
+     "team": "OKC",
+     "opponent": "BKN",
+     "value": 2.0,
+     "detail": "2 blocks for OKC against BKN",
+     "game_id": "401910082",
+     "field": 229
+    },
+    {
+     "player": "Adou Thiero",
+     "team": "LAL",
+     "opponent": "NO",
+     "value": 2.0,
+     "detail": "2 blocks for LAL against NO",
+     "game_id": "401910081",
+     "field": 229
+    },
+    {
+     "player": "Andrew Nembhard",
+     "team": "IND",
+     "opponent": "ATL",
+     "value": 2.0,
+     "detail": "2 blocks for IND against ATL",
+     "game_id": "401910085",
+     "field": 229
+    },
+    {
+     "player": "Ausar Thompson",
+     "team": "DET",
+     "opponent": "MEM",
+     "value": 2.0,
+     "detail": "2 blocks for DET against MEM",
+     "game_id": "401910076",
+     "field": 229
+    },
+    {
+     "player": "Cody Williams",
+     "team": "MIN",
+     "opponent": "LAC",
+     "value": 2.0,
+     "detail": "2 blocks for MIN against LAC",
+     "game_id": "401910084",
+     "field": 229
+    },
+    {
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "ORL",
+     "value": 2.0,
+     "detail": "2 blocks for DAL against ORL",
+     "game_id": "401910079",
+     "field": 229
     }
    ]
   }
