@@ -1,72 +1,76 @@
 {
  "version": 1,
- "date": "2026-12-03",
- "stamp": "8e0711642641",
- "source_date": "2026-12-02",
- "opens": "2026-12-03T07:00:00-05:00",
+ "date": "2026-12-04",
+ "stamp": "c327cce2c8f0",
+ "source_date": "2026-12-03",
+ "opens": "2026-12-04T07:00:00-05:00",
  "questions": [
   {
-   "kind": "led_the_night",
+   "kind": "last_before",
    "sport": "NBA",
-   "setup": "Last night's box scores list 229 players.",
-   "prompt": "Who had the most assists in the NBA last night?",
+   "setup": "Darryn Peterson blocked 6 shots for UTAH yesterday.",
+   "prompt": "Before Darryn Peterson, who was the last NBA player with five blocks in a game?",
    "options": [
-    "Nikola Jokic",
-    "Andrew Nembhard",
-    "Braden Smith",
-    "Jalen Brunson"
+    "Keon Ellis",
+    "Zion Williamson",
+    "Dylan Cardwell",
+    "Tristan Vukcevic"
    ],
    "answer": 1,
-   "explain": "Andrew Nembhard \u2014 12 assists for IND against ATL.",
+   "explain": "Zion Williamson \u2014 5 blocks for NO on December 2, 2026, 1 days earlier.",
    "links": [
     {
-     "label": "December 2, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910085"
-    }
-   ],
-   "id": "2026-12-03-1"
-  },
-  {
-   "kind": "led_the_night",
-   "sport": "NBA",
-   "setup": "Last night's box scores list 229 players.",
-   "prompt": "Who grabbed the most rebounds in the NBA last night?",
-   "options": [
-    "Brook Lopez",
-    "Jaden McDaniels",
-    "Adem Bona",
-    "Kel'el Ware"
-   ],
-   "answer": 2,
-   "explain": "Adem Bona \u2014 15 rebounds for PHI against DEN.",
-   "links": [
-    {
-     "label": "December 2, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910077"
-    }
-   ],
-   "id": "2026-12-03-2"
-  },
-  {
-   "kind": "led_the_night",
-   "sport": "NBA",
-   "setup": "Last night's box scores list 229 players.",
-   "prompt": "Who blocked the most shots in the NBA last night?",
-   "options": [
-    "Zion Williamson",
-    "Tacko Fall",
-    "Aday Mara",
-    "Adou Thiero"
-   ],
-   "answer": 0,
-   "explain": "Zion Williamson \u2014 5 blocks for NO against LAL.",
-   "links": [
+     "label": "December 3, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910089"
+    },
     {
      "label": "December 2, 2026 box score",
      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910081"
     }
    ],
-   "id": "2026-12-03-3"
+   "id": "2026-12-04-1"
+  },
+  {
+   "kind": "led_the_night",
+   "sport": "NBA",
+   "setup": "Last night's box scores list 65 players.",
+   "prompt": "Who made the most three-pointers in the NBA last night?",
+   "options": [
+    "Trae Young",
+    "Tre Johnson",
+    "Deni Avdija",
+    "Kyshawn George"
+   ],
+   "answer": 1,
+   "explain": "Tre Johnson \u2014 6 threes and 22 points for WSH against MIA.",
+   "links": [
+    {
+     "label": "December 3, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910086"
+    }
+   ],
+   "id": "2026-12-04-2"
+  },
+  {
+   "kind": "led_the_night",
+   "sport": "NFL",
+   "setup": "Last night's box scores list 7 ball-carriers.",
+   "prompt": "Who ran for the most yards in the NFL yesterday?",
+   "options": [
+    "Emmett Johnson",
+    "Kyren Williams",
+    "Xavier Smith",
+    "Blake Corum"
+   ],
+   "answer": 3,
+   "explain": "Blake Corum \u2014 107 yards on 19 carries for LAR against KC.",
+   "links": [
+    {
+     "label": "December 3, 2026 box score",
+     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873096"
+    }
+   ],
+   "id": "2026-12-04-3"
   }
  ],
  "coverage": {
@@ -101,7 +105,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -159,7 +163,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -211,7 +215,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -229,6 +233,6 @@
    }
   ]
  },
- "built_at": "2026-12-03T13:10:53Z",
- "closes": "2026-12-04T07:00:00-05:00"
+ "built_at": "2026-12-04T19:38:48Z",
+ "closes": "2026-12-05T07:00:00-05:00"
 }
