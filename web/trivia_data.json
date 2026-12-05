@@ -1,76 +1,55 @@
 {
  "version": 1,
- "date": "2026-12-04",
- "stamp": "c327cce2c8f0",
- "source_date": "2026-12-03",
- "opens": "2026-12-04T07:00:00-05:00",
+ "date": "2026-12-05",
+ "stamp": "ca2d7b15d702",
+ "source_date": "2026-12-04",
+ "opens": "2026-12-05T07:00:00-05:00",
  "questions": [
   {
    "kind": "last_before",
    "sport": "NBA",
-   "setup": "Darryn Peterson blocked 6 shots for UTAH yesterday.",
-   "prompt": "Before Darryn Peterson, who was the last NBA player with five blocks in a game?",
+   "setup": "Victor Wembanyama scored 40 points for SA against DAL yesterday.",
+   "prompt": "Before Victor Wembanyama, who was the last NBA player to score 40 in a game?",
    "options": [
-    "Keon Ellis",
-    "Zion Williamson",
-    "Dylan Cardwell",
-    "Tristan Vukcevic"
+    "Luka Doncic",
+    "Keyonte George",
+    "Bogdan Bogdanovic",
+    "Blake Griffin"
    ],
-   "answer": 1,
-   "explain": "Zion Williamson \u2014 5 blocks for NO on December 2, 2026, 1 days earlier.",
+   "answer": 0,
+   "explain": "Luka Doncic \u2014 45 points for LAL on December 2, 2026, 2 days earlier.",
    "links": [
     {
-     "label": "December 3, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910089"
+     "label": "December 4, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401909451"
     },
     {
      "label": "December 2, 2026 box score",
      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910081"
     }
    ],
-   "id": "2026-12-04-1"
+   "id": "2026-12-05-1"
   },
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 65 players.",
-   "prompt": "Who made the most three-pointers in the NBA last night?",
+   "setup": "Last night's box scores list 38 players.",
+   "prompt": "Who had the most assists in the NBA last night?",
    "options": [
-    "Trae Young",
-    "Tre Johnson",
-    "Deni Avdija",
-    "Kyshawn George"
+    "Cooper Flagg",
+    "LeBron James",
+    "De'Aaron Fox",
+    "Dylan Harper"
    ],
-   "answer": 1,
-   "explain": "Tre Johnson \u2014 6 threes and 22 points for WSH against MIA.",
+   "answer": 2,
+   "explain": "De'Aaron Fox \u2014 13 assists for SA against DAL.",
    "links": [
     {
-     "label": "December 3, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910086"
+     "label": "December 4, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401909451"
     }
    ],
-   "id": "2026-12-04-2"
-  },
-  {
-   "kind": "led_the_night",
-   "sport": "NFL",
-   "setup": "Last night's box scores list 7 ball-carriers.",
-   "prompt": "Who ran for the most yards in the NFL yesterday?",
-   "options": [
-    "Emmett Johnson",
-    "Kyren Williams",
-    "Xavier Smith",
-    "Blake Corum"
-   ],
-   "answer": 3,
-   "explain": "Blake Corum \u2014 107 yards on 19 carries for LAR against KC.",
-   "links": [
-    {
-     "label": "December 3, 2026 box score",
-     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873096"
-    }
-   ],
-   "id": "2026-12-04-3"
+   "id": "2026-12-05-2"
   }
  ],
  "coverage": {
@@ -105,7 +84,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-03",
+    "through": "2026-12-04",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -163,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-03",
+    "through": "2026-12-04",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -215,7 +194,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-03",
+    "through": "2026-12-04",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -233,6 +212,6 @@
    }
   ]
  },
- "built_at": "2026-12-04T19:38:48Z",
- "closes": "2026-12-05T07:00:00-05:00"
+ "built_at": "2026-12-05T19:09:04Z",
+ "closes": "2026-12-06T07:00:00-05:00"
 }

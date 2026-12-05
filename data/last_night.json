@@ -1,451 +1,193 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "boards": {
+  "nba_points": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "DAL",
+     "value": 40.0,
+     "detail": "40 points in 36 minutes for SA against DAL",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "SA",
+     "value": 38.0,
+     "detail": "38 points in 41 minutes for DAL against SA",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "Daniel Gafford",
+     "team": "DAL",
+     "opponent": "SA",
+     "value": 32.0,
+     "detail": "32 points in 33 minutes for DAL against SA",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "Dylan Harper",
+     "team": "SA",
+     "opponent": "DAL",
+     "value": 31.0,
+     "detail": "31 points in 36 minutes for SA against DAL",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "LeBron James",
+     "team": "PHI",
+     "opponent": "ATL",
+     "value": 28.0,
+     "detail": "28 points in 36 minutes for PHI against ATL",
+     "game_id": "401909450",
+     "field": 38
+    },
+    {
+     "player": "Joel Embiid",
+     "team": "PHI",
+     "opponent": "ATL",
+     "value": 24.0,
+     "detail": "24 points in 35 minutes for PHI against ATL",
+     "game_id": "401909450",
+     "field": 38
+    },
+    {
+     "player": "Jalen Johnson",
+     "team": "ATL",
+     "opponent": "PHI",
+     "value": 23.0,
+     "detail": "23 points in 34 minutes for ATL against PHI",
+     "game_id": "401909450",
+     "field": 38
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "team": "ATL",
+     "opponent": "PHI",
+     "value": 21.0,
+     "detail": "21 points in 31 minutes for ATL against PHI",
+     "game_id": "401909450",
+     "field": 38
+    },
+    {
+     "player": "De'Aaron Fox",
+     "team": "SA",
+     "opponent": "DAL",
+     "value": 19.0,
+     "detail": "19 points in 34 minutes for SA against DAL",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "Aaron Wiggins",
+     "team": "ATL",
+     "opponent": "PHI",
+     "value": 18.0,
+     "detail": "18 points in 31 minutes for ATL against PHI",
+     "game_id": "401909450",
+     "field": 38
+    }
+   ]
+  },
   "nba_assists": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Davion Mitchell",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 12.0,
-     "detail": "12 assists for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Deni Avdija",
-     "team": "POR",
-     "opponent": "UTAH",
-     "value": 10.0,
-     "detail": "10 assists for POR against UTAH",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Trae Young",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 10.0,
-     "detail": "10 assists for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 9.0,
-     "detail": "9 assists for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "James Harden",
-     "team": "CLE",
-     "opponent": "CHI",
-     "value": 9.0,
-     "detail": "9 assists for CLE against CHI",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Kyshawn George",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 7.0,
-     "detail": "7 assists for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Josh Giddey",
-     "team": "CHI",
-     "opponent": "CLE",
-     "value": 5.0,
-     "detail": "5 assists for CHI against CLE",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Ace Bailey",
-     "team": "UTAH",
-     "opponent": "POR",
-     "value": 4.0,
-     "detail": "4 assists for UTAH against POR",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 4.0,
-     "detail": "4 assists for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Donovan Mitchell",
-     "team": "CLE",
-     "opponent": "CHI",
-     "value": 4.0,
-     "detail": "4 assists for CLE against CHI",
-     "game_id": "401910087",
-     "field": 65
-    }
-   ]
-  },
-  "nba_threes": {
-   "sport": "NBA",
-   "rows": [
-    {
-     "player": "Tre Johnson",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 6.0,
-     "detail": "6 threes and 22 points for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "opponent": "CLE",
-     "value": 5.0,
-     "detail": "5 threes and 17 points for CHI against CLE",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Kyshawn George",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 5.0,
-     "detail": "5 threes and 28 points for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "James Harden",
-     "team": "CLE",
-     "opponent": "CHI",
-     "value": 4.0,
-     "detail": "4 threes and 19 points for CLE against CHI",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Scoot Henderson",
-     "team": "POR",
-     "opponent": "UTAH",
-     "value": 4.0,
-     "detail": "4 threes and 26 points for POR against UTAH",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Toumani Camara",
-     "team": "POR",
-     "opponent": "UTAH",
-     "value": 4.0,
-     "detail": "4 threes and 18 points for POR against UTAH",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Deni Avdija",
-     "team": "POR",
-     "opponent": "UTAH",
-     "value": 3.0,
-     "detail": "3 threes and 27 points for POR against UTAH",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Klay Thompson",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 3.0,
-     "detail": "3 threes and 18 points for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Ryan Conwell",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 3.0,
-     "detail": "3 threes and 13 points for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Trae Young",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 3.0,
-     "detail": "3 threes and 12 points for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    }
-   ]
-  },
-  "nba_blocks": {
-   "sport": "NBA",
-   "rows": [
-    {
-     "player": "Darryn Peterson",
-     "team": "UTAH",
-     "opponent": "POR",
-     "value": 6.0,
-     "detail": "6 blocks for UTAH against POR",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "MIA",
-     "value": 3.0,
-     "detail": "3 blocks for WSH against MIA",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Andrew Wiggins",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 2.0,
-     "detail": "2 blocks for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Donovan Clingan",
-     "team": "POR",
-     "opponent": "UTAH",
-     "value": 2.0,
-     "detail": "2 blocks for POR against UTAH",
-     "game_id": "401910089",
-     "field": 65
-    },
-    {
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "opponent": "WSH",
-     "value": 2.0,
-     "detail": "2 blocks for MIA against WSH",
-     "game_id": "401910086",
-     "field": 65
-    },
-    {
-     "player": "Jarrett Allen",
-     "team": "CLE",
-     "opponent": "CHI",
-     "value": 2.0,
-     "detail": "2 blocks for CLE against CHI",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Josh Giddey",
-     "team": "CHI",
-     "opponent": "CLE",
-     "value": 2.0,
-     "detail": "2 blocks for CHI against CLE",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "opponent": "CLE",
-     "value": 2.0,
-     "detail": "2 blocks for CHI against CLE",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Peyton Watson",
-     "team": "CLE",
-     "opponent": "CHI",
-     "value": 2.0,
-     "detail": "2 blocks for CLE against CHI",
-     "game_id": "401910087",
-     "field": 65
-    },
-    {
-     "player": "Ace Bailey",
-     "team": "UTAH",
-     "opponent": "POR",
-     "value": 1.0,
-     "detail": "1 blocks for UTAH against POR",
-     "game_id": "401910089",
-     "field": 65
-    }
-   ]
-  },
-  "nfl_rush_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Blake Corum",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 107.0,
-     "detail": "107 yards on 19 carries for LAR against KC",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Kenneth Walker III",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": 60.0,
-     "detail": "60 yards on 20 carries for KC against LAR",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Patrick Mahomes",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": 26.0,
-     "detail": "26 yards on 5 carries for KC against LAR",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Kyren Williams",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 14.0,
-     "detail": "14 yards on 4 carries for LAR against KC",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Matthew Stafford",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 12.0,
-     "detail": "12 yards on 3 carries for LAR against KC",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Xavier Smith",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 3.0,
-     "detail": "3 yards on 1 carries for LAR against KC",
-     "game_id": "401873096",
-     "field": 7
-    },
-    {
-     "player": "Emmett Johnson",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": -2.0,
-     "detail": "-2 yards on 1 carries for KC against LAR",
-     "game_id": "401873096",
-     "field": 7
-    }
-   ]
-  },
-  "nfl_tackles": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Quentin Lake",
-     "team": "LAR",
-     "opponent": "KC",
+     "player": "De'Aaron Fox",
+     "team": "SA",
+     "opponent": "DAL",
      "value": 13.0,
-     "detail": "13 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "detail": "13 assists for SA against DAL",
+     "game_id": "401909451",
+     "field": 38
     },
     {
-     "player": "Drue Tranquill",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": 11.0,
-     "detail": "11 tackles for KC against LAR",
-     "game_id": "401873096",
-     "field": 39
+     "player": "Joel Embiid",
+     "team": "PHI",
+     "opponent": "ATL",
+     "value": 9.0,
+     "detail": "9 assists for PHI against ATL",
+     "game_id": "401909450",
+     "field": 38
     },
     {
-     "player": "Nick Bolton",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": 11.0,
-     "detail": "11 tackles for KC against LAR",
-     "game_id": "401873096",
-     "field": 39
+     "player": "Kingston Flemings",
+     "team": "ATL",
+     "opponent": "PHI",
+     "value": 9.0,
+     "detail": "9 assists for ATL against PHI",
+     "game_id": "401909450",
+     "field": 38
     },
     {
-     "player": "Chamarri Conner",
-     "team": "KC",
-     "opponent": "LAR",
-     "value": 7.0,
-     "detail": "7 tackles for KC against LAR",
-     "game_id": "401873096",
-     "field": 39
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "SA",
+     "value": 8.0,
+     "detail": "8 assists for DAL against SA",
+     "game_id": "401909451",
+     "field": 38
     },
     {
-     "player": "Kam Curl",
-     "team": "LAR",
-     "opponent": "KC",
+     "player": "Kyrie Irving",
+     "team": "DAL",
+     "opponent": "SA",
+     "value": 8.0,
+     "detail": "8 assists for DAL against SA",
+     "game_id": "401909451",
+     "field": 38
+    },
+    {
+     "player": "Jalen Johnson",
+     "team": "ATL",
+     "opponent": "PHI",
      "value": 6.0,
-     "detail": "6 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "detail": "6 assists for ATL against PHI",
+     "game_id": "401909450",
+     "field": 38
     },
     {
-     "player": "Trent McDuffie",
-     "team": "LAR",
-     "opponent": "KC",
+     "player": "VJ Edgecombe",
+     "team": "PHI",
+     "opponent": "ATL",
      "value": 6.0,
-     "detail": "6 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "detail": "6 assists for PHI against ATL",
+     "game_id": "401909450",
+     "field": 38
     },
     {
-     "player": "Braden Fiske",
-     "team": "LAR",
-     "opponent": "KC",
+     "player": "Daniel Gafford",
+     "team": "DAL",
+     "opponent": "SA",
      "value": 5.0,
-     "detail": "5 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "detail": "5 assists for DAL against SA",
+     "game_id": "401909451",
+     "field": 38
     },
     {
-     "player": "Josh Wallace",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 5.0,
-     "detail": "5 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "player": "Dylan Harper",
+     "team": "SA",
+     "opponent": "DAL",
+     "value": 4.0,
+     "detail": "4 assists for SA against DAL",
+     "game_id": "401909451",
+     "field": 38
     },
     {
-     "player": "Kamren Kinchens",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 5.0,
-     "detail": "5 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
-    },
-    {
-     "player": "Nate Landman",
-     "team": "LAR",
-     "opponent": "KC",
-     "value": 5.0,
-     "detail": "5 tackles for LAR against KC",
-     "game_id": "401873096",
-     "field": 39
+     "player": "LeBron James",
+     "team": "PHI",
+     "opponent": "ATL",
+     "value": 4.0,
+     "detail": "4 assists for PHI against ATL",
+     "game_id": "401909450",
+     "field": 38
     }
    ]
   }
