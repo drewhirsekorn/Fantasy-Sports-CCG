@@ -1,55 +1,72 @@
 {
  "version": 1,
- "date": "2026-12-05",
- "stamp": "ca2d7b15d702",
- "source_date": "2026-12-04",
- "opens": "2026-12-05T07:00:00-05:00",
+ "date": "2026-12-06",
+ "stamp": "1daf6e0e3c7c",
+ "source_date": "2026-12-05",
+ "opens": "2026-12-06T07:00:00-05:00",
  "questions": [
   {
-   "kind": "last_before",
+   "kind": "most_recent",
    "sport": "NBA",
-   "setup": "Victor Wembanyama scored 40 points for SA against DAL yesterday.",
-   "prompt": "Before Victor Wembanyama, who was the last NBA player to score 40 in a game?",
+   "setup": "Nobody managed a 40-point game in the NBA yesterday.",
+   "prompt": "Who had the most recent one?",
    "options": [
-    "Luka Doncic",
-    "Keyonte George",
-    "Bogdan Bogdanovic",
-    "Blake Griffin"
+    "Dejounte Murray",
+    "Victor Wembanyama",
+    "Larry D. Johnson",
+    "Brandon Ingram"
    ],
-   "answer": 0,
-   "explain": "Luka Doncic \u2014 45 points for LAL on December 2, 2026, 2 days earlier.",
+   "answer": 1,
+   "explain": "Victor Wembanyama \u2014 40 points for SA vs DAL on December 4, 2026.",
    "links": [
     {
      "label": "December 4, 2026 box score",
      "url": "https://www.espn.com/nba/boxscore/_/gameId/401909451"
-    },
+    }
+   ],
+   "id": "2026-12-06-1"
+  },
+  {
+   "kind": "most_recent",
+   "sport": "NBA",
+   "setup": "Nobody managed a 40-point triple-double in the NBA yesterday.",
+   "prompt": "Who had the most recent one?",
+   "options": [
+    "Jayson Tatum",
+    "Giannis Antetokounmpo",
+    "Luka Doncic",
+    "Stephon Castle"
+   ],
+   "answer": 2,
+   "explain": "Luka Doncic \u2014 45 points for LAL vs NO on December 2, 2026.",
+   "links": [
     {
      "label": "December 2, 2026 box score",
      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910081"
     }
    ],
-   "id": "2026-12-05-1"
+   "id": "2026-12-06-2"
   },
   {
-   "kind": "led_the_night",
+   "kind": "most_recent",
    "sport": "NBA",
-   "setup": "Last night's box scores list 38 players.",
-   "prompt": "Who had the most assists in the NBA last night?",
+   "setup": "Nobody managed a five-block game in the NBA yesterday.",
+   "prompt": "Who had the most recent one?",
    "options": [
-    "Cooper Flagg",
-    "LeBron James",
-    "De'Aaron Fox",
-    "Dylan Harper"
+    "Danny Manning",
+    "Darryn Peterson",
+    "Elden Campbell",
+    "Jonathan Isaac"
    ],
-   "answer": 2,
-   "explain": "De'Aaron Fox \u2014 13 assists for SA against DAL.",
+   "answer": 1,
+   "explain": "Darryn Peterson \u2014 6 blocks for UTAH vs POR on December 3, 2026.",
    "links": [
     {
-     "label": "December 4, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401909451"
+     "label": "December 3, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910089"
     }
    ],
-   "id": "2026-12-05-2"
+   "id": "2026-12-06-3"
   }
  ],
  "coverage": {
@@ -84,7 +101,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -142,7 +159,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -194,7 +211,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -212,6 +229,6 @@
    }
   ]
  },
- "built_at": "2026-12-05T19:09:04Z",
- "closes": "2026-12-06T07:00:00-05:00"
+ "built_at": "2026-12-06T19:06:49Z",
+ "closes": "2026-12-07T07:00:00-05:00"
 }
