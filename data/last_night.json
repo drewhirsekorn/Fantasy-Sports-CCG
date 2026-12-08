@@ -1,288 +1,288 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "boards": {
+  "nba_points": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "CHA",
+     "value": 54.0,
+     "detail": "54 points in 39 minutes for TOR against CHA",
+     "game_id": "401937104",
+     "field": 93
+    },
+    {
+     "player": "Stephen Curry",
+     "team": "GS",
+     "opponent": "NO",
+     "value": 47.0,
+     "detail": "47 points in 31 minutes for GS against NO",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Tyrese Haliburton",
+     "team": "IND",
+     "opponent": "MIA",
+     "value": 33.0,
+     "detail": "33 points in 21 minutes for IND against MIA",
+     "game_id": "401937103",
+     "field": 93
+    },
+    {
+     "player": "Zion Williamson",
+     "team": "NO",
+     "opponent": "GS",
+     "value": 29.0,
+     "detail": "29 points in 32 minutes for NO against GS",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Julius Randle",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 24.0,
+     "detail": "24 points in 31 minutes for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Naz Reid",
+     "team": "CHA",
+     "opponent": "TOR",
+     "value": 24.0,
+     "detail": "24 points in 40 minutes for CHA against TOR",
+     "game_id": "401937104",
+     "field": 93
+    },
+    {
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 22.0,
+     "detail": "22 points in 26 minutes for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Pascal Siakam",
+     "team": "IND",
+     "opponent": "MIA",
+     "value": 22.0,
+     "detail": "22 points in 25 minutes for IND against MIA",
+     "game_id": "401937103",
+     "field": 93
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 21.0,
+     "detail": "21 points in 32 minutes for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "opponent": "IND",
+     "value": 20.0,
+     "detail": "20 points in 34 minutes for MIA against IND",
+     "game_id": "401937103",
+     "field": 93
+    }
+   ]
+  },
   "nba_rebounds": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "NY",
-     "value": 16.0,
-     "detail": "16 rebounds for WSH against NY",
-     "game_id": "401937099",
-     "field": 154
-    },
-    {
-     "player": "Aday Mara",
-     "team": "OKC",
-     "opponent": "LAL",
+     "player": "Naz Reid",
+     "team": "CHA",
+     "opponent": "TOR",
      "value": 14.0,
-     "detail": "14 rebounds for OKC against LAL",
-     "game_id": "401937101",
-     "field": 154
+     "detail": "14 rebounds for CHA against TOR",
+     "game_id": "401937104",
+     "field": 93
     },
     {
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "opponent": "DEN",
-     "value": 13.0,
-     "detail": "13 rebounds for SAC against DEN",
-     "game_id": "401937102",
-     "field": 154
-    },
-    {
-     "player": "Isaiah Hartenstein",
-     "team": "OKC",
-     "opponent": "LAL",
-     "value": 13.0,
-     "detail": "13 rebounds for OKC against LAL",
-     "game_id": "401937101",
-     "field": 154
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "team": "NY",
-     "opponent": "WSH",
-     "value": 13.0,
-     "detail": "13 rebounds for NY against WSH",
-     "game_id": "401937099",
-     "field": 154
-    },
-    {
-     "player": "Nikola Jokic",
-     "team": "DEN",
-     "opponent": "SAC",
-     "value": 13.0,
-     "detail": "13 rebounds for DEN against SAC",
-     "game_id": "401937102",
-     "field": 154
-    },
-    {
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "opponent": "PHX",
+     "player": "Ivica Zubac",
+     "team": "IND",
+     "opponent": "MIA",
      "value": 12.0,
-     "detail": "12 rebounds for HOU against PHX",
-     "game_id": "401937096",
-     "field": 154
+     "detail": "12 rebounds for IND against MIA",
+     "game_id": "401937103",
+     "field": 93
     },
     {
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "opponent": "OKC",
+     "player": "Charles Bassey",
+     "team": "GS",
+     "opponent": "NO",
      "value": 11.0,
-     "detail": "11 rebounds for LAL against OKC",
-     "game_id": "401937101",
-     "field": 154
+     "detail": "11 rebounds for GS against NO",
+     "game_id": "401937106",
+     "field": 93
     },
     {
-     "player": "De'Andre Hunter",
-     "team": "SAC",
-     "opponent": "DEN",
-     "value": 10.0,
-     "detail": "10 rebounds for SAC against DEN",
-     "game_id": "401937102",
-     "field": 154
+     "player": "Moussa Diabate",
+     "team": "CHA",
+     "opponent": "TOR",
+     "value": 11.0,
+     "detail": "11 rebounds for CHA against TOR",
+     "game_id": "401937104",
+     "field": 93
     },
     {
-     "player": "Luka Doncic",
-     "team": "LAL",
-     "opponent": "OKC",
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "CHI",
      "value": 10.0,
-     "detail": "10 rebounds for LAL against OKC",
-     "game_id": "401937101",
-     "field": 154
+     "detail": "10 rebounds for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Draymond Green",
+     "team": "GS",
+     "opponent": "NO",
+     "value": 10.0,
+     "detail": "10 rebounds for GS against NO",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Jakob Poeltl",
+     "team": "TOR",
+     "opponent": "CHA",
+     "value": 10.0,
+     "detail": "10 rebounds for TOR against CHA",
+     "game_id": "401937104",
+     "field": 93
+    },
+    {
+     "player": "Brandin Podziemski",
+     "team": "GS",
+     "opponent": "NO",
+     "value": 9.0,
+     "detail": "9 rebounds for GS against NO",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 9.0,
+     "detail": "9 rebounds for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Yaxel Lendeborg",
+     "team": "GS",
+     "opponent": "NO",
+     "value": 9.0,
+     "detail": "9 rebounds for GS against NO",
+     "game_id": "401937106",
+     "field": 93
     }
    ]
   },
-  "nba_assists": {
+  "nba_threes": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "opponent": "LAL",
-     "value": 13.0,
-     "detail": "13 assists for OKC against LAL",
-     "game_id": "401937101",
-     "field": 154
-    },
-    {
-     "player": "Trae Young",
-     "team": "WSH",
-     "opponent": "NY",
-     "value": 12.0,
-     "detail": "12 assists for WSH against NY",
-     "game_id": "401937099",
-     "field": 154
-    },
-    {
-     "player": "Nikola Jokic",
-     "team": "DEN",
-     "opponent": "SAC",
-     "value": 10.0,
-     "detail": "10 assists for DEN against SAC",
-     "game_id": "401937102",
-     "field": 154
-    },
-    {
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "opponent": "PHX",
-     "value": 8.0,
-     "detail": "8 assists for HOU against PHX",
-     "game_id": "401937096",
-     "field": 154
-    },
-    {
-     "player": "Collin Gillespie",
-     "team": "PHX",
-     "opponent": "HOU",
-     "value": 8.0,
-     "detail": "8 assists for PHX against HOU",
-     "game_id": "401937096",
-     "field": 154
-    },
-    {
-     "player": "Donovan Mitchell",
-     "team": "CLE",
-     "opponent": "ORL",
-     "value": 8.0,
-     "detail": "8 assists for CLE against ORL",
-     "game_id": "401937098",
-     "field": 154
-    },
-    {
-     "player": "Fred VanVleet",
-     "team": "HOU",
-     "opponent": "PHX",
-     "value": 8.0,
-     "detail": "8 assists for HOU against PHX",
-     "game_id": "401937096",
-     "field": 154
-    },
-    {
-     "player": "Luka Doncic",
-     "team": "LAL",
-     "opponent": "OKC",
-     "value": 8.0,
-     "detail": "8 assists for LAL against OKC",
-     "game_id": "401937101",
-     "field": 154
-    },
-    {
-     "player": "Mikal Bridges",
-     "team": "NY",
-     "opponent": "WSH",
-     "value": 8.0,
-     "detail": "8 assists for NY against WSH",
-     "game_id": "401937099",
-     "field": 154
-    },
-    {
-     "player": "Darius Garland",
-     "team": "LAC",
-     "opponent": "MIN",
-     "value": 7.0,
-     "detail": "7 assists for LAC against MIN",
-     "game_id": "401937100",
-     "field": 154
-    }
-   ]
-  },
-  "nfl_pass_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Kirk Cousins",
-     "team": "MIN",
-     "opponent": "CAR",
-     "value": 382.0,
-     "detail": "382 yards and 2 touchdowns for MIN against CAR",
-     "game_id": "401873106",
-     "field": 30
-    },
-    {
-     "player": "Jordan Love",
-     "team": "GB",
+     "player": "Stephen Curry",
+     "team": "GS",
      "opponent": "NO",
-     "value": 344.0,
-     "detail": "344 yards and 3 touchdowns for GB against NO",
-     "game_id": "401873099",
-     "field": 30
+     "value": 9.0,
+     "detail": "9 threes and 47 points for GS against NO",
+     "game_id": "401937106",
+     "field": 93
     },
     {
-     "player": "Kedon Slovis",
-     "team": "ARI",
-     "opponent": "PHI",
-     "value": 309.0,
-     "detail": "309 yards and 3 touchdowns for ARI against PHI",
-     "game_id": "401873104",
-     "field": 30
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 6.0,
+     "detail": "6 threes and 22 points for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
     },
     {
-     "player": "Brock Purdy",
-     "team": "SF",
-     "opponent": "NYG",
-     "value": 308.0,
-     "detail": "308 yards and 4 touchdowns for SF against NYG",
-     "game_id": "401873095",
-     "field": 30
-    },
-    {
-     "player": "Joe Burrow",
-     "team": "CIN",
-     "opponent": "CLE",
-     "value": 306.0,
-     "detail": "306 yards and 0 touchdowns for CIN against CLE",
-     "game_id": "401873097",
-     "field": 30
-    },
-    {
-     "player": "Mason Rudolph",
-     "team": "PIT",
-     "opponent": "HOU",
-     "value": 286.0,
-     "detail": "286 yards and 1 touchdowns for PIT against HOU",
-     "game_id": "401873107",
-     "field": 30
-    },
-    {
-     "player": "Cam Ward",
-     "team": "TEN",
-     "opponent": "WSH",
-     "value": 285.0,
-     "detail": "285 yards and 2 touchdowns for TEN against WSH",
-     "game_id": "401873102",
-     "field": 30
-    },
-    {
-     "player": "Tommy DeVito",
-     "team": "NE",
-     "opponent": "BUF",
-     "value": 265.0,
-     "detail": "265 yards and 2 touchdowns for NE against BUF",
-     "game_id": "401873105",
-     "field": 30
-    },
-    {
-     "player": "Bo Nix",
-     "team": "DEN",
+     "player": "Tyrese Haliburton",
+     "team": "IND",
      "opponent": "MIA",
-     "value": 258.0,
-     "detail": "258 yards and 3 touchdowns for DEN against MIA",
-     "game_id": "401873103",
-     "field": 30
+     "value": 6.0,
+     "detail": "6 threes and 33 points for IND against MIA",
+     "game_id": "401937103",
+     "field": 93
     },
     {
-     "player": "Jared Goff",
-     "team": "DET",
-     "opponent": "ATL",
-     "value": 258.0,
-     "detail": "258 yards and 1 touchdowns for DET against ATL",
-     "game_id": "401873098",
-     "field": 30
+     "player": "Michael Porter Jr.",
+     "team": "BKN",
+     "opponent": "CHI",
+     "value": 5.0,
+     "detail": "5 threes and 21 points for BKN against CHI",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Coby White",
+     "team": "CHA",
+     "opponent": "TOR",
+     "value": 4.0,
+     "detail": "4 threes and 20 points for CHA against TOR",
+     "game_id": "401937104",
+     "field": 93
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "team": "IND",
+     "opponent": "MIA",
+     "value": 4.0,
+     "detail": "4 threes and 16 points for IND against MIA",
+     "game_id": "401937103",
+     "field": 93
+    },
+    {
+     "player": "Brandin Podziemski",
+     "team": "GS",
+     "opponent": "NO",
+     "value": 3.0,
+     "detail": "3 threes and 12 points for GS against NO",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "opponent": "BKN",
+     "value": 3.0,
+     "detail": "3 threes and 11 points for CHI against BKN",
+     "game_id": "401937105",
+     "field": 93
+    },
+    {
+     "player": "Jalen Green",
+     "team": "NO",
+     "opponent": "GS",
+     "value": 3.0,
+     "detail": "3 threes and 19 points for NO against GS",
+     "game_id": "401937106",
+     "field": 93
+    },
+    {
+     "player": "Jamison Battle",
+     "team": "TOR",
+     "opponent": "CHA",
+     "value": 3.0,
+     "detail": "3 threes and 14 points for TOR against CHA",
+     "game_id": "401937104",
+     "field": 93
     }
    ]
   },
@@ -290,94 +290,85 @@
    "sport": "NFL",
    "rows": [
     {
-     "player": "Tyler Allgeier",
-     "team": "ARI",
-     "opponent": "PHI",
-     "value": 141.0,
-     "detail": "141 yards on 29 carries for ARI against PHI",
-     "game_id": "401873104",
-     "field": 94
+     "player": "Zach Charbonnet",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 111.0,
+     "detail": "111 yards on 23 carries for SEA against DAL",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Travis Etienne Jr.",
-     "team": "NO",
-     "opponent": "GB",
-     "value": 118.0,
-     "detail": "118 yards on 17 carries for NO against GB",
-     "game_id": "401873099",
-     "field": 94
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 87.0,
+     "detail": "87 yards on 14 carries for SEA against DAL",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Audric Estime",
-     "team": "NO",
-     "opponent": "GB",
-     "value": 106.0,
-     "detail": "106 yards on 19 carries for NO against GB",
-     "game_id": "401873099",
-     "field": 94
+     "player": "Javonte Williams",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 32.0,
+     "detail": "32 yards on 14 carries for DAL against SEA",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Tony Pollard",
-     "team": "TEN",
-     "opponent": "WSH",
-     "value": 105.0,
-     "detail": "105 yards on 37 carries for TEN against WSH",
-     "game_id": "401873102",
-     "field": 94
+     "player": "Dak Prescott",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 21.0,
+     "detail": "21 yards on 4 carries for DAL against SEA",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Saquon Barkley",
-     "team": "PHI",
-     "opponent": "ARI",
-     "value": 100.0,
-     "detail": "100 yards on 13 carries for PHI against ARI",
-     "game_id": "401873104",
-     "field": 94
+     "player": "Kendre Miller",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 18.0,
+     "detail": "18 yards on 7 carries for DAL against SEA",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Christian McCaffrey",
-     "team": "SF",
-     "opponent": "NYG",
-     "value": 95.0,
-     "detail": "95 yards on 15 carries for SF against NYG",
-     "game_id": "401873095",
-     "field": 94
+     "player": "Sam Darnold",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 8.0,
+     "detail": "8 yards on 1 carries for SEA against DAL",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Rhamondre Stevenson",
-     "team": "NE",
-     "opponent": "BUF",
-     "value": 92.0,
-     "detail": "92 yards on 17 carries for NE against BUF",
-     "game_id": "401873105",
-     "field": 94
+     "player": "Hunter Luepke",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 4.0,
+     "detail": "4 yards on 1 carries for DAL against SEA",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Jonah Coleman",
-     "team": "DEN",
-     "opponent": "MIA",
-     "value": 90.0,
-     "detail": "90 yards on 18 carries for DEN against MIA",
-     "game_id": "401873103",
-     "field": 94
+     "player": "AJ Barner",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 2.0,
+     "detail": "2 yards on 3 carries for SEA against DAL",
+     "game_id": "401873108",
+     "field": 9
     },
     {
-     "player": "Bucky Irving",
-     "team": "TB",
-     "opponent": "LAC",
-     "value": 85.0,
-     "detail": "85 yards on 30 carries for TB against LAC",
-     "game_id": "401873101",
-     "field": 94
-    },
-    {
-     "player": "Shedeur Sanders",
-     "team": "CLE",
-     "opponent": "CIN",
-     "value": 75.0,
-     "detail": "75 yards on 11 carries for CLE against CIN",
-     "game_id": "401873097",
-     "field": 94
+     "player": "Brevyn Spann-Ford",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 1.0,
+     "detail": "1 yards on 1 carries for DAL against SEA",
+     "game_id": "401873108",
+     "field": 9
     }
    ]
   },
@@ -385,189 +376,94 @@
    "sport": "NFL",
    "rows": [
     {
-     "player": "Justin Jefferson",
-     "team": "MIN",
-     "opponent": "CAR",
-     "value": 219.0,
-     "detail": "219 yards on 13 catches for MIN against CAR",
-     "game_id": "401873106",
-     "field": 192
+     "player": "CeeDee Lamb",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 99.0,
+     "detail": "99 yards on 5 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Carnell Tate",
-     "team": "TEN",
-     "opponent": "WSH",
-     "value": 187.0,
-     "detail": "187 yards on 6 catches for TEN against WSH",
-     "game_id": "401873102",
-     "field": 192
+     "player": "AJ Barner",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 34.0,
+     "detail": "34 yards on 1 catches for SEA against DAL",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Ja'Marr Chase",
-     "team": "CIN",
-     "opponent": "CLE",
-     "value": 172.0,
-     "detail": "172 yards on 12 catches for CIN against CLE",
-     "game_id": "401873097",
-     "field": 192
+     "player": "Ryan Flournoy",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 33.0,
+     "detail": "33 yards on 4 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Matthew Golden",
-     "team": "GB",
-     "opponent": "NO",
-     "value": 136.0,
-     "detail": "136 yards on 6 catches for GB against NO",
-     "game_id": "401873099",
-     "field": 192
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 32.0,
+     "detail": "32 yards on 2 catches for SEA against DAL",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Rome Odunze",
-     "team": "CHI",
-     "opponent": "JAX",
-     "value": 129.0,
-     "detail": "129 yards on 5 catches for CHI against JAX",
-     "game_id": "401873100",
-     "field": 192
+     "player": "Brevyn Spann-Ford",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 25.0,
+     "detail": "25 yards on 2 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Pat Bryant",
-     "team": "DEN",
-     "opponent": "MIA",
-     "value": 115.0,
-     "detail": "115 yards on 8 catches for DEN against MIA",
-     "game_id": "401873103",
-     "field": 192
+     "player": "George Pickens",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 23.0,
+     "detail": "23 yards on 3 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Harrison Wallace III",
-     "team": "ARI",
-     "opponent": "PHI",
-     "value": 114.0,
-     "detail": "114 yards on 10 catches for ARI against PHI",
-     "game_id": "401873104",
-     "field": 192
+     "player": "Rashid Shaheed",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 22.0,
+     "detail": "22 yards on 2 catches for SEA against DAL",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Reggie Virgil",
-     "team": "ARI",
-     "opponent": "PHI",
-     "value": 114.0,
-     "detail": "114 yards on 2 catches for ARI against PHI",
-     "game_id": "401873104",
-     "field": 192
+     "player": "Luke Schoonmaker",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 19.0,
+     "detail": "19 yards on 1 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Ladd McConkey",
-     "team": "LAC",
-     "opponent": "TB",
-     "value": 112.0,
-     "detail": "112 yards on 6 catches for LAC against TB",
-     "game_id": "401873101",
-     "field": 192
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "opponent": "DAL",
+     "value": 15.0,
+     "detail": "15 yards on 1 catches for SEA against DAL",
+     "game_id": "401873108",
+     "field": 14
     },
     {
-     "player": "Darnell Mooney",
-     "team": "NYG",
-     "opponent": "SF",
-     "value": 106.0,
-     "detail": "106 yards on 3 catches for NYG against SF",
-     "game_id": "401873095",
-     "field": 192
-    }
-   ]
-  },
-  "nfl_pass_td": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Brock Purdy",
-     "team": "SF",
-     "opponent": "NYG",
-     "value": 4.0,
-     "detail": "4 touchdowns and 308 yards for SF against NYG",
-     "game_id": "401873095",
-     "field": 30
-    },
-    {
-     "player": "Bo Nix",
-     "team": "DEN",
-     "opponent": "MIA",
-     "value": 3.0,
-     "detail": "3 touchdowns and 258 yards for DEN against MIA",
-     "game_id": "401873103",
-     "field": 30
-    },
-    {
-     "player": "Caleb Williams",
-     "team": "CHI",
-     "opponent": "JAX",
-     "value": 3.0,
-     "detail": "3 touchdowns and 234 yards for CHI against JAX",
-     "game_id": "401873100",
-     "field": 30
-    },
-    {
-     "player": "Jordan Love",
-     "team": "GB",
-     "opponent": "NO",
-     "value": 3.0,
-     "detail": "3 touchdowns and 344 yards for GB against NO",
-     "game_id": "401873099",
-     "field": 30
-    },
-    {
-     "player": "Kedon Slovis",
-     "team": "ARI",
-     "opponent": "PHI",
-     "value": 3.0,
-     "detail": "3 touchdowns and 309 yards for ARI against PHI",
-     "game_id": "401873104",
-     "field": 30
-    },
-    {
-     "player": "Bryce Young",
-     "team": "CAR",
-     "opponent": "MIN",
-     "value": 2.0,
-     "detail": "2 touchdowns and 255 yards for CAR against MIN",
-     "game_id": "401873106",
-     "field": 30
-    },
-    {
-     "player": "Cam Ward",
-     "team": "TEN",
-     "opponent": "WSH",
-     "value": 2.0,
-     "detail": "2 touchdowns and 285 yards for TEN against WSH",
-     "game_id": "401873102",
-     "field": 30
-    },
-    {
-     "player": "J.J. McCarthy",
-     "team": "NYG",
-     "opponent": "SF",
-     "value": 2.0,
-     "detail": "2 touchdowns and 238 yards for NYG against SF",
-     "game_id": "401873095",
-     "field": 30
-    },
-    {
-     "player": "Joe Milton III",
-     "team": "PHI",
-     "opponent": "ARI",
-     "value": 2.0,
-     "detail": "2 touchdowns and 155 yards for PHI against ARI",
-     "game_id": "401873104",
-     "field": 30
-    },
-    {
-     "player": "Josh Allen",
-     "team": "BUF",
-     "opponent": "NE",
-     "value": 2.0,
-     "detail": "2 touchdowns and 217 yards for BUF against NE",
-     "game_id": "401873105",
-     "field": 30
+     "player": "Javonte Williams",
+     "team": "DAL",
+     "opponent": "SEA",
+     "value": 14.0,
+     "detail": "14 yards on 3 catches for DAL against SEA",
+     "game_id": "401873108",
+     "field": 14
     }
    ]
   }
