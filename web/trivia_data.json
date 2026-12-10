@@ -1,76 +1,72 @@
 {
  "version": 1,
- "date": "2026-12-08",
- "stamp": "04fb40b5c675",
- "source_date": "2026-12-07",
- "opens": "2026-12-08T07:00:00-05:00",
+ "date": "2026-12-09",
+ "stamp": "5c3bbfca8691",
+ "source_date": "2026-12-08",
+ "opens": "2026-12-09T07:00:00-05:00",
  "questions": [
   {
-   "kind": "last_before",
-   "sport": "NBA",
-   "setup": "Scottie Barnes scored 54 points for TOR against CHA yesterday.",
-   "prompt": "Before Scottie Barnes, who was the last NBA player to score 40 in a game?",
-   "options": [
-    "Donovan Mitchell",
-    "Jerami Grant",
-    "Jim Jackson",
-    "Victor Wembanyama"
-   ],
-   "answer": 3,
-   "explain": "Victor Wembanyama \u2014 40 points for SA on December 4, 2026, 3 days earlier.",
-   "links": [
-    {
-     "label": "December 7, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401937104"
-    },
-    {
-     "label": "December 4, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401909451"
-    }
-   ],
-   "id": "2026-12-08-1"
-  },
-  {
    "kind": "led_the_night",
-   "sport": "NFL",
-   "setup": "Last night's box scores list 14 pass-catchers.",
-   "prompt": "Who had the most receiving yards in the NFL yesterday?",
+   "sport": "NBA",
+   "setup": "Last night's box scores list 42 players.",
+   "prompt": "Who grabbed the most rebounds in the NBA last night?",
    "options": [
-    "Javonte Williams",
-    "CeeDee Lamb",
-    "Jaxon Smith-Njigba",
-    "Brevyn Spann-Ford"
+    "Victor Wembanyama",
+    "Mitchell Robinson",
+    "Julian Champagnie",
+    "Cedric Coward"
    ],
    "answer": 1,
-   "explain": "CeeDee Lamb \u2014 99 yards on 5 catches for DAL against SEA.",
+   "explain": "Mitchell Robinson \u2014 15 rebounds for BOS against ATL.",
    "links": [
     {
-     "label": "December 7, 2026 box score",
-     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108"
+     "label": "December 8, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401937079"
     }
    ],
-   "id": "2026-12-08-2"
+   "id": "2026-12-09-1"
   },
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 93 players.",
+   "setup": "Last night's box scores list 42 players.",
    "prompt": "Who made the most three-pointers in the NBA last night?",
    "options": [
-    "Kelly Oubre Jr.",
-    "Jamison Battle",
-    "Stephen Curry",
-    "Tyrese Haliburton"
+    "Jayson Tatum",
+    "Hugo Gonzalez",
+    "Devin Vassell",
+    "Onyeka Okongwu"
    ],
-   "answer": 2,
-   "explain": "Stephen Curry \u2014 9 threes and 47 points for GS against NO.",
+   "answer": 0,
+   "explain": "Jayson Tatum \u2014 7 threes and 33 points for BOS against ATL.",
    "links": [
     {
-     "label": "December 7, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401937106"
+     "label": "December 8, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401937079"
     }
    ],
-   "id": "2026-12-08-3"
+   "id": "2026-12-09-2"
+  },
+  {
+   "kind": "most_recent",
+   "sport": "NFL",
+   "setup": "Nobody managed a four-touchdown game in the NFL yesterday.",
+   "prompt": "Who had the most recent one?",
+   "options": [
+    "Brock Purdy",
+    "Tua Tagovailoa",
+    "C.J. Stroud",
+    "Josh Allen"
+   ],
+   "answer": 0,
+   "explain": "Brock Purdy \u2014 4 touchdowns for SF vs NYG on December 6, 2026.",
+   "links": [
+    {
+     "label": "December 6, 2026 box score",
+     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873095"
+    }
+   ],
+   "id": "2026-12-09-3"
   }
  ],
  "coverage": {
@@ -105,7 +101,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -163,7 +159,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -215,7 +211,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -233,6 +229,6 @@
    }
   ]
  },
- "built_at": "2026-12-08T22:15:54Z",
- "closes": "2026-12-09T07:00:00-05:00"
+ "built_at": "2026-12-10T01:21:41Z",
+ "closes": "2026-12-10T07:00:00-05:00"
 }

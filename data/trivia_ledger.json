@@ -32,7 +32,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -90,7 +90,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -142,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",

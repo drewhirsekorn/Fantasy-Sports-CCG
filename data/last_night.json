@@ -1,98 +1,98 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "boards": {
   "nba_points": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Scottie Barnes",
-     "team": "TOR",
-     "opponent": "CHA",
-     "value": 54.0,
-     "detail": "54 points in 39 minutes for TOR against CHA",
-     "game_id": "401937104",
-     "field": 93
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 35.0,
+     "detail": "35 points in 35 minutes for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Stephen Curry",
-     "team": "GS",
-     "opponent": "NO",
-     "value": 47.0,
-     "detail": "47 points in 31 minutes for GS against NO",
-     "game_id": "401937106",
-     "field": 93
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "team": "IND",
-     "opponent": "MIA",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "opponent": "ATL",
      "value": 33.0,
-     "detail": "33 points in 21 minutes for IND against MIA",
-     "game_id": "401937103",
-     "field": 93
+     "detail": "33 points in 37 minutes for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Zion Williamson",
-     "team": "NO",
-     "opponent": "GS",
-     "value": 29.0,
-     "detail": "29 points in 32 minutes for NO against GS",
-     "game_id": "401937106",
-     "field": 93
-    },
-    {
-     "player": "Julius Randle",
-     "team": "BKN",
-     "opponent": "CHI",
-     "value": 24.0,
-     "detail": "24 points in 31 minutes for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
-    },
-    {
-     "player": "Naz Reid",
-     "team": "CHA",
-     "opponent": "TOR",
-     "value": 24.0,
-     "detail": "24 points in 40 minutes for CHA against TOR",
-     "game_id": "401937104",
-     "field": 93
-    },
-    {
-     "player": "Danny Wolf",
-     "team": "BKN",
-     "opponent": "CHI",
-     "value": 22.0,
-     "detail": "22 points in 26 minutes for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
-    },
-    {
-     "player": "Pascal Siakam",
-     "team": "IND",
-     "opponent": "MIA",
-     "value": 22.0,
-     "detail": "22 points in 25 minutes for IND against MIA",
-     "game_id": "401937103",
-     "field": 93
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "team": "BKN",
-     "opponent": "CHI",
-     "value": 21.0,
-     "detail": "21 points in 32 minutes for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
-    },
-    {
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "opponent": "IND",
+     "player": "Nickeil Alexander-Walker",
+     "team": "ATL",
+     "opponent": "BOS",
      "value": 20.0,
-     "detail": "20 points in 34 minutes for MIA against IND",
-     "game_id": "401937103",
-     "field": 93
+     "detail": "20 points in 36 minutes for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Payton Pritchard",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 20.0,
+     "detail": "20 points in 33 minutes for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Stephon Castle",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 20.0,
+     "detail": "20 points in 32 minutes for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 19.0,
+     "detail": "19 points in 37 minutes for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "opponent": "SA",
+     "value": 17.0,
+     "detail": "17 points in 34 minutes for MEM against SA",
+     "game_id": "401937080",
+     "field": 42
+    },
+    {
+     "player": "Aaron Wiggins",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 16.0,
+     "detail": "16 points in 34 minutes for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Derrick White",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 16.0,
+     "detail": "16 points in 32 minutes for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Devin Vassell",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 16.0,
+     "detail": "16 points in 35 minutes for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     }
    ]
   },
@@ -100,94 +100,94 @@
    "sport": "NBA",
    "rows": [
     {
-     "player": "Naz Reid",
-     "team": "CHA",
-     "opponent": "TOR",
+     "player": "Mitchell Robinson",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 15.0,
+     "detail": "15 rebounds for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "team": "ATL",
+     "opponent": "BOS",
      "value": 14.0,
-     "detail": "14 rebounds for CHA against TOR",
-     "game_id": "401937104",
-     "field": 93
+     "detail": "14 rebounds for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Ivica Zubac",
-     "team": "IND",
-     "opponent": "MIA",
-     "value": 12.0,
-     "detail": "12 rebounds for IND against MIA",
-     "game_id": "401937103",
-     "field": 93
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 14.0,
+     "detail": "14 rebounds for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Charles Bassey",
-     "team": "GS",
-     "opponent": "NO",
+     "player": "Zach Edey",
+     "team": "MEM",
+     "opponent": "SA",
      "value": 11.0,
-     "detail": "11 rebounds for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "detail": "11 rebounds for MEM against SA",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Moussa Diabate",
-     "team": "CHA",
-     "opponent": "TOR",
-     "value": 11.0,
-     "detail": "11 rebounds for CHA against TOR",
-     "game_id": "401937104",
-     "field": 93
-    },
-    {
-     "player": "Danny Wolf",
-     "team": "BKN",
-     "opponent": "CHI",
+     "player": "Dyson Daniels",
+     "team": "ATL",
+     "opponent": "BOS",
      "value": 10.0,
-     "detail": "10 rebounds for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
+     "detail": "10 rebounds for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Draymond Green",
-     "team": "GS",
-     "opponent": "NO",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "opponent": "ATL",
      "value": 10.0,
-     "detail": "10 rebounds for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "detail": "10 rebounds for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Jakob Poeltl",
-     "team": "TOR",
-     "opponent": "CHA",
-     "value": 10.0,
-     "detail": "10 rebounds for TOR against CHA",
-     "game_id": "401937104",
-     "field": 93
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "opponent": "SA",
+     "value": 8.0,
+     "detail": "8 rebounds for MEM against SA",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Brandin Podziemski",
-     "team": "GS",
-     "opponent": "NO",
-     "value": 9.0,
-     "detail": "9 rebounds for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "player": "Corey Kispert",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 8.0,
+     "detail": "8 rebounds for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Day'Ron Sharpe",
-     "team": "BKN",
-     "opponent": "CHI",
-     "value": 9.0,
-     "detail": "9 rebounds for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
+     "player": "Jalen Johnson",
+     "team": "ATL",
+     "opponent": "BOS",
+     "value": 7.0,
+     "detail": "7 rebounds for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Yaxel Lendeborg",
-     "team": "GS",
-     "opponent": "NO",
-     "value": 9.0,
-     "detail": "9 rebounds for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "player": "Julian Champagnie",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 7.0,
+     "detail": "7 rebounds for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     }
    ]
   },
@@ -195,275 +195,94 @@
    "sport": "NBA",
    "rows": [
     {
-     "player": "Stephen Curry",
-     "team": "GS",
-     "opponent": "NO",
-     "value": 9.0,
-     "detail": "9 threes and 47 points for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 7.0,
+     "detail": "7 threes and 33 points for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Danny Wolf",
-     "team": "BKN",
-     "opponent": "CHI",
-     "value": 6.0,
-     "detail": "6 threes and 22 points for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "team": "IND",
-     "opponent": "MIA",
-     "value": 6.0,
-     "detail": "6 threes and 33 points for IND against MIA",
-     "game_id": "401937103",
-     "field": 93
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "team": "BKN",
-     "opponent": "CHI",
+     "player": "Onyeka Okongwu",
+     "team": "ATL",
+     "opponent": "BOS",
      "value": 5.0,
-     "detail": "5 threes and 21 points for BKN against CHI",
-     "game_id": "401937105",
-     "field": 93
+     "detail": "5 threes and 19 points for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Coby White",
-     "team": "CHA",
-     "opponent": "TOR",
+     "player": "Aaron Wiggins",
+     "team": "ATL",
+     "opponent": "BOS",
      "value": 4.0,
-     "detail": "4 threes and 20 points for CHA against TOR",
-     "game_id": "401937104",
-     "field": 93
+     "detail": "4 threes and 16 points for ATL against BOS",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Kelly Oubre Jr.",
-     "team": "IND",
-     "opponent": "MIA",
+     "player": "Victor Wembanyama",
+     "team": "SA",
+     "opponent": "MEM",
      "value": 4.0,
-     "detail": "4 threes and 16 points for IND against MIA",
-     "game_id": "401937103",
-     "field": 93
+     "detail": "4 threes and 35 points for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Brandin Podziemski",
-     "team": "GS",
-     "opponent": "NO",
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "opponent": "SA",
      "value": 3.0,
-     "detail": "3 threes and 12 points for GS against NO",
-     "game_id": "401937106",
-     "field": 93
+     "detail": "3 threes and 17 points for MEM against SA",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "opponent": "BKN",
+     "player": "Devin Vassell",
+     "team": "SA",
+     "opponent": "MEM",
      "value": 3.0,
-     "detail": "3 threes and 11 points for CHI against BKN",
-     "game_id": "401937105",
-     "field": 93
+     "detail": "3 threes and 16 points for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Jalen Green",
-     "team": "NO",
-     "opponent": "GS",
-     "value": 3.0,
-     "detail": "3 threes and 19 points for NO against GS",
-     "game_id": "401937106",
-     "field": 93
-    },
-    {
-     "player": "Jamison Battle",
-     "team": "TOR",
-     "opponent": "CHA",
-     "value": 3.0,
-     "detail": "3 threes and 14 points for TOR against CHA",
-     "game_id": "401937104",
-     "field": 93
-    }
-   ]
-  },
-  "nfl_rush_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "Zach Charbonnet",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 111.0,
-     "detail": "111 yards on 23 carries for SEA against DAL",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Emanuel Wilson",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 87.0,
-     "detail": "87 yards on 14 carries for SEA against DAL",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Javonte Williams",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 32.0,
-     "detail": "32 yards on 14 carries for DAL against SEA",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Dak Prescott",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 21.0,
-     "detail": "21 yards on 4 carries for DAL against SEA",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Kendre Miller",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 18.0,
-     "detail": "18 yards on 7 carries for DAL against SEA",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Sam Darnold",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 8.0,
-     "detail": "8 yards on 1 carries for SEA against DAL",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "Hunter Luepke",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 4.0,
-     "detail": "4 yards on 1 carries for DAL against SEA",
-     "game_id": "401873108",
-     "field": 9
-    },
-    {
-     "player": "AJ Barner",
-     "team": "SEA",
-     "opponent": "DAL",
+     "player": "De'Aaron Fox",
+     "team": "SA",
+     "opponent": "MEM",
      "value": 2.0,
-     "detail": "2 yards on 3 carries for SEA against DAL",
-     "game_id": "401873108",
-     "field": 9
+     "detail": "2 threes and 13 points for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     },
     {
-     "player": "Brevyn Spann-Ford",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 1.0,
-     "detail": "1 yards on 1 carries for DAL against SEA",
-     "game_id": "401873108",
-     "field": 9
-    }
-   ]
-  },
-  "nfl_rec_yards": {
-   "sport": "NFL",
-   "rows": [
-    {
-     "player": "CeeDee Lamb",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 99.0,
-     "detail": "99 yards on 5 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
+     "player": "Derrick White",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 2.0,
+     "detail": "2 threes and 16 points for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "AJ Barner",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 34.0,
-     "detail": "34 yards on 1 catches for SEA against DAL",
-     "game_id": "401873108",
-     "field": 14
+     "player": "Hugo Gonzalez",
+     "team": "BOS",
+     "opponent": "ATL",
+     "value": 2.0,
+     "detail": "2 threes and 11 points for BOS against ATL",
+     "game_id": "401937079",
+     "field": 42
     },
     {
-     "player": "Ryan Flournoy",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 33.0,
-     "detail": "33 yards on 4 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Jaxon Smith-Njigba",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 32.0,
-     "detail": "32 yards on 2 catches for SEA against DAL",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Brevyn Spann-Ford",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 25.0,
-     "detail": "25 yards on 2 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "George Pickens",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 23.0,
-     "detail": "23 yards on 3 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Rashid Shaheed",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 22.0,
-     "detail": "22 yards on 2 catches for SEA against DAL",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Luke Schoonmaker",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 19.0,
-     "detail": "19 yards on 1 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Emanuel Wilson",
-     "team": "SEA",
-     "opponent": "DAL",
-     "value": 15.0,
-     "detail": "15 yards on 1 catches for SEA against DAL",
-     "game_id": "401873108",
-     "field": 14
-    },
-    {
-     "player": "Javonte Williams",
-     "team": "DAL",
-     "opponent": "SEA",
-     "value": 14.0,
-     "detail": "14 yards on 3 catches for DAL against SEA",
-     "game_id": "401873108",
-     "field": 14
+     "player": "Jordan McLaughlin",
+     "team": "SA",
+     "opponent": "MEM",
+     "value": 2.0,
+     "detail": "2 threes and 8 points for SA against MEM",
+     "game_id": "401937080",
+     "field": 42
     }
    ]
   }
