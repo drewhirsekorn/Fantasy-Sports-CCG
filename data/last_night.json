@@ -1,4 +1,575 @@
 {
- "date": "2026-12-09",
- "boards": {}
+ "date": "2026-12-10",
+ "boards": {
+  "nba_points": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Austin Reaves",
+     "team": "LAL",
+     "opponent": "UTAH",
+     "value": 34.0,
+     "detail": "34 points in 35 minutes for LAL against UTAH",
+     "game_id": "401937115",
+     "field": 286
+    },
+    {
+     "player": "Dillon Brooks",
+     "team": "PHX",
+     "opponent": "OKC",
+     "value": 33.0,
+     "detail": "33 points in 36 minutes for PHX against OKC",
+     "game_id": "401937113",
+     "field": 286
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "team": "NY",
+     "opponent": "CHA",
+     "value": 33.0,
+     "detail": "33 points in 38 minutes for NY against CHA",
+     "game_id": "401937107",
+     "field": 286
+    },
+    {
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "opponent": "LAC",
+     "value": 33.0,
+     "detail": "33 points in 34 minutes for HOU against LAC",
+     "game_id": "401937117",
+     "field": 286
+    },
+    {
+     "player": "Julius Randle",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 32.0,
+     "detail": "32 points in 42 minutes for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Zion Williamson",
+     "team": "NO",
+     "opponent": "BKN",
+     "value": 31.0,
+     "detail": "31 points in 39 minutes for NO against BKN",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Darius Acuff Jr.",
+     "team": "SAC",
+     "opponent": "MIN",
+     "value": 29.0,
+     "detail": "29 points in 41 minutes for SAC against MIN",
+     "game_id": "401937116",
+     "field": 286
+    },
+    {
+     "player": "Mikel Brown Jr.",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 29.0,
+     "detail": "29 points in 34 minutes for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Deni Avdija",
+     "team": "POR",
+     "opponent": "DAL",
+     "value": 27.0,
+     "detail": "27 points in 33 minutes for POR against DAL",
+     "game_id": "401938765",
+     "field": 286
+    },
+    {
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "MIL",
+     "value": 27.0,
+     "detail": "27 points in 38 minutes for TOR against MIL",
+     "game_id": "401937112",
+     "field": 286
+    }
+   ]
+  },
+  "nba_rebounds": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Anthony Davis",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 14.0,
+     "detail": "14 rebounds for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 13.0,
+     "detail": "13 rebounds for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Domantas Sabonis",
+     "team": "SAC",
+     "opponent": "MIN",
+     "value": 13.0,
+     "detail": "13 rebounds for SAC against MIN",
+     "game_id": "401937116",
+     "field": 286
+    },
+    {
+     "player": "Ivica Zubac",
+     "team": "IND",
+     "opponent": "WSH",
+     "value": 13.0,
+     "detail": "13 rebounds for IND against WSH",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 13.0,
+     "detail": "13 rebounds for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Rudy Gobert",
+     "team": "MIN",
+     "opponent": "SAC",
+     "value": 13.0,
+     "detail": "13 rebounds for MIN against SAC",
+     "game_id": "401937116",
+     "field": 286
+    },
+    {
+     "player": "Aday Mara",
+     "team": "OKC",
+     "opponent": "PHX",
+     "value": 12.0,
+     "detail": "12 rebounds for OKC against PHX",
+     "game_id": "401937113",
+     "field": 286
+    },
+    {
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 12.0,
+     "detail": "12 rebounds for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "team": "OKC",
+     "opponent": "PHX",
+     "value": 12.0,
+     "detail": "12 rebounds for OKC against PHX",
+     "game_id": "401937113",
+     "field": 286
+    },
+    {
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "opponent": "UTAH",
+     "value": 12.0,
+     "detail": "12 rebounds for LAL against UTAH",
+     "game_id": "401937115",
+     "field": 286
+    }
+   ]
+  },
+  "nba_assists": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Keyonte George",
+     "team": "UTAH",
+     "opponent": "LAL",
+     "value": 13.0,
+     "detail": "13 assists for UTAH against LAL",
+     "game_id": "401937115",
+     "field": 286
+    },
+    {
+     "player": "Trae Young",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 12.0,
+     "detail": "12 assists for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "opponent": "LAC",
+     "value": 11.0,
+     "detail": "11 assists for HOU against LAC",
+     "game_id": "401937117",
+     "field": 286
+    },
+    {
+     "player": "Immanuel Quickley",
+     "team": "TOR",
+     "opponent": "MIL",
+     "value": 11.0,
+     "detail": "11 assists for TOR against MIL",
+     "game_id": "401937112",
+     "field": 286
+    },
+    {
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "MIL",
+     "value": 11.0,
+     "detail": "11 assists for TOR against MIL",
+     "game_id": "401937112",
+     "field": 286
+    },
+    {
+     "player": "Cooper Flagg",
+     "team": "DAL",
+     "opponent": "POR",
+     "value": 10.0,
+     "detail": "10 assists for DAL against POR",
+     "game_id": "401938765",
+     "field": 286
+    },
+    {
+     "player": "Coby White",
+     "team": "CHA",
+     "opponent": "NY",
+     "value": 9.0,
+     "detail": "9 assists for CHA against NY",
+     "game_id": "401937107",
+     "field": 286
+    },
+    {
+     "player": "Brandon Ingram",
+     "team": "LAC",
+     "opponent": "HOU",
+     "value": 8.0,
+     "detail": "8 assists for LAC against HOU",
+     "game_id": "401937117",
+     "field": 286
+    },
+    {
+     "player": "Isaiah Joe",
+     "team": "DET",
+     "opponent": "PHI",
+     "value": 8.0,
+     "detail": "8 assists for DET against PHI",
+     "game_id": "401938680",
+     "field": 286
+    },
+    {
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "opponent": "LAC",
+     "value": 8.0,
+     "detail": "8 assists for HOU against LAC",
+     "game_id": "401937117",
+     "field": 286
+    }
+   ]
+  },
+  "nba_threes": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Jamison Battle",
+     "team": "TOR",
+     "opponent": "MIL",
+     "value": 7.0,
+     "detail": "7 threes and 23 points for TOR against MIL",
+     "game_id": "401937112",
+     "field": 286
+    },
+    {
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "opponent": "SAC",
+     "value": 6.0,
+     "detail": "6 threes and 21 points for MIN against SAC",
+     "game_id": "401937116",
+     "field": 286
+    },
+    {
+     "player": "Danny Wolf",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 6.0,
+     "detail": "6 threes and 21 points for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Stephen Curry",
+     "team": "GS",
+     "opponent": "DEN",
+     "value": 6.0,
+     "detail": "6 threes and 23 points for GS against DEN",
+     "game_id": "401937114",
+     "field": 286
+    },
+    {
+     "player": "Desmond Bane",
+     "team": "ORL",
+     "opponent": "CHI",
+     "value": 5.0,
+     "detail": "5 threes and 19 points for ORL against CHI",
+     "game_id": "401937108",
+     "field": 286
+    },
+    {
+     "player": "Dillon Brooks",
+     "team": "PHX",
+     "opponent": "OKC",
+     "value": 5.0,
+     "detail": "5 threes and 33 points for PHX against OKC",
+     "game_id": "401937113",
+     "field": 286
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "team": "HOU",
+     "opponent": "LAC",
+     "value": 5.0,
+     "detail": "5 threes and 17 points for HOU against LAC",
+     "game_id": "401937117",
+     "field": 286
+    },
+    {
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "opponent": "LAC",
+     "value": 5.0,
+     "detail": "5 threes and 33 points for HOU against LAC",
+     "game_id": "401937117",
+     "field": 286
+    },
+    {
+     "player": "Mikel Brown Jr.",
+     "team": "BKN",
+     "opponent": "NO",
+     "value": 5.0,
+     "detail": "5 threes and 29 points for BKN against NO",
+     "game_id": "401937110",
+     "field": 286
+    },
+    {
+     "player": "Ryan Conwell",
+     "team": "MIA",
+     "opponent": "CLE",
+     "value": 5.0,
+     "detail": "5 threes and 19 points for MIA against CLE",
+     "game_id": "401937111",
+     "field": 286
+    }
+   ]
+  },
+  "nba_blocks": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Kyshawn George",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 6.0,
+     "detail": "6 blocks for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Anthony Davis",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 5.0,
+     "detail": "5 blocks for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Alex Sarr",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 4.0,
+     "detail": "4 blocks for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Daniel Gafford",
+     "team": "DAL",
+     "opponent": "POR",
+     "value": 4.0,
+     "detail": "4 blocks for DAL against POR",
+     "game_id": "401938765",
+     "field": 286
+    },
+    {
+     "player": "Scottie Barnes",
+     "team": "TOR",
+     "opponent": "MIL",
+     "value": 3.0,
+     "detail": "3 blocks for TOR against MIL",
+     "game_id": "401937112",
+     "field": 286
+    },
+    {
+     "player": "Toumani Camara",
+     "team": "POR",
+     "opponent": "DAL",
+     "value": 3.0,
+     "detail": "3 blocks for POR against DAL",
+     "game_id": "401938765",
+     "field": 286
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "opponent": "SAC",
+     "value": 2.0,
+     "detail": "2 blocks for MIN against SAC",
+     "game_id": "401937116",
+     "field": 286
+    },
+    {
+     "player": "Bilal Coulibaly",
+     "team": "WSH",
+     "opponent": "IND",
+     "value": 2.0,
+     "detail": "2 blocks for WSH against IND",
+     "game_id": "401937109",
+     "field": 286
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "opponent": "CLE",
+     "value": 2.0,
+     "detail": "2 blocks for MIA against CLE",
+     "game_id": "401937111",
+     "field": 286
+    },
+    {
+     "player": "Isaac Okoro",
+     "team": "CHI",
+     "opponent": "ORL",
+     "value": 2.0,
+     "detail": "2 blocks for CHI against ORL",
+     "game_id": "401937108",
+     "field": 286
+    }
+   ]
+  },
+  "nfl_tackles": {
+   "sport": "NFL",
+   "rows": [
+    {
+     "player": "Robert Spillane",
+     "team": "NE",
+     "opponent": "MIN",
+     "value": 10.0,
+     "detail": "10 tackles for NE against MIN",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Christian Elliss",
+     "team": "NE",
+     "opponent": "MIN",
+     "value": 9.0,
+     "detail": "9 tackles for NE against MIN",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Blake Cashman",
+     "team": "MIN",
+     "opponent": "NE",
+     "value": 8.0,
+     "detail": "8 tackles for MIN against NE",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Ivan Pace Jr.",
+     "team": "MIN",
+     "opponent": "NE",
+     "value": 8.0,
+     "detail": "8 tackles for MIN against NE",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Kevin Byard",
+     "team": "NE",
+     "opponent": "MIN",
+     "value": 8.0,
+     "detail": "8 tackles for NE against MIN",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Christian Gonzalez",
+     "team": "NE",
+     "opponent": "MIN",
+     "value": 6.0,
+     "detail": "6 tackles for NE against MIN",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Jake Golday",
+     "team": "MIN",
+     "opponent": "NE",
+     "value": 6.0,
+     "detail": "6 tackles for MIN against NE",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Jalen Redmond",
+     "team": "MIN",
+     "opponent": "NE",
+     "value": 6.0,
+     "detail": "6 tackles for MIN against NE",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Tyrion Ingram-Dawkins",
+     "team": "MIN",
+     "opponent": "NE",
+     "value": 6.0,
+     "detail": "6 tackles for MIN against NE",
+     "game_id": "401873109",
+     "field": 47
+    },
+    {
+     "player": "Elijah Ponder",
+     "team": "NE",
+     "opponent": "MIN",
+     "value": 5.0,
+     "detail": "5 tackles for NE against MIN",
+     "game_id": "401873109",
+     "field": 47
+    }
+   ]
+  }
+ }
 }
