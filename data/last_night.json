@@ -1,98 +1,98 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "boards": {
   "nba_points": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Victor Wembanyama",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 30.0,
-     "detail": "30 points in 39 minutes for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Donovan Mitchell",
+     "team": "CLE",
+     "opponent": "GS",
+     "value": 38.0,
+     "detail": "38 points in 37 minutes for CLE against GS",
+     "game_id": "401910093",
+     "field": 177
     },
     {
-     "player": "Paul George",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 22.0,
-     "detail": "22 points in 37 minutes for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Brice Sensabaugh",
+     "team": "UTAH",
+     "opponent": "DEN",
+     "value": 35.0,
+     "detail": "35 points in 30 minutes for UTAH against DEN",
+     "game_id": "401910096",
+     "field": 177
     },
     {
-     "player": "Derrick White",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 19.0,
-     "detail": "19 points in 36 minutes for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "UTAH",
+     "value": 31.0,
+     "detail": "31 points in 32 minutes for DEN against UTAH",
+     "game_id": "401910096",
+     "field": 177
     },
     {
-     "player": "Stephon Castle",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 15.0,
-     "detail": "15 points in 36 minutes for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Tyrese Maxey",
+     "team": "PHI",
+     "opponent": "ORL",
+     "value": 29.0,
+     "detail": "29 points in 34 minutes for PHI against ORL",
+     "game_id": "401910092",
+     "field": 177
     },
     {
-     "player": "Baylor Scheierman",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 14.0,
-     "detail": "14 points in 28 minutes for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "opponent": "PHX",
+     "value": 28.0,
+     "detail": "28 points in 34 minutes for MIN against PHX",
+     "game_id": "401910095",
+     "field": 177
     },
     {
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 14.0,
-     "detail": "14 points in 41 minutes for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Dillon Brooks",
+     "team": "PHX",
+     "opponent": "MIN",
+     "value": 28.0,
+     "detail": "28 points in 31 minutes for PHX against MIN",
+     "game_id": "401910095",
+     "field": 177
     },
     {
-     "player": "Devin Vassell",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 13.0,
-     "detail": "13 points in 32 minutes for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Yaxel Lendeborg",
+     "team": "GS",
+     "opponent": "CLE",
+     "value": 27.0,
+     "detail": "27 points in 36 minutes for GS against CLE",
+     "game_id": "401910093",
+     "field": 177
     },
     {
-     "player": "Dylan Harper",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 11.0,
-     "detail": "11 points in 32 minutes for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Miles Bridges",
+     "team": "PHX",
+     "opponent": "MIN",
+     "value": 26.0,
+     "detail": "26 points in 29 minutes for PHX against MIN",
+     "game_id": "401910095",
+     "field": 177
     },
     {
-     "player": "Carter Bryant",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 7.0,
-     "detail": "7 points in 22 minutes for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Brandon Miller",
+     "team": "CHA",
+     "opponent": "WSH",
+     "value": 25.0,
+     "detail": "25 points in 36 minutes for CHA against WSH",
+     "game_id": "401910091",
+     "field": 177
     },
     {
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 7.0,
-     "detail": "7 points in 22 minutes for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Cam Spencer",
+     "team": "MEM",
+     "opponent": "MIL",
+     "value": 25.0,
+     "detail": "25 points in 29 minutes for MEM against MIL",
+     "game_id": "401910090",
+     "field": 177
     }
    ]
   },
@@ -100,94 +100,189 @@
    "sport": "NBA",
    "rows": [
     {
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 18.0,
-     "detail": "18 rebounds for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "opponent": "NY",
+     "value": 17.0,
+     "detail": "17 rebounds for MIA against NY",
+     "game_id": "401910094",
+     "field": 177
     },
     {
-     "player": "Victor Wembanyama",
-     "team": "SA",
-     "opponent": "BOS",
+     "player": "Karl-Anthony Towns",
+     "team": "NY",
+     "opponent": "MIA",
+     "value": 15.0,
+     "detail": "15 rebounds for NY against MIA",
+     "game_id": "401910094",
+     "field": 177
+    },
+    {
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "opponent": "NY",
      "value": 14.0,
-     "detail": "14 rebounds for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "detail": "14 rebounds for MIA against NY",
+     "game_id": "401910094",
+     "field": 177
     },
     {
-     "player": "Baylor Scheierman",
-     "team": "BOS",
-     "opponent": "SA",
+     "player": "Naz Reid",
+     "team": "CHA",
+     "opponent": "WSH",
+     "value": 14.0,
+     "detail": "14 rebounds for CHA against WSH",
+     "game_id": "401910091",
+     "field": 177
+    },
+    {
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "opponent": "ATL",
+     "value": 12.0,
+     "detail": "12 rebounds for POR against ATL",
+     "game_id": "401910097",
+     "field": 177
+    },
+    {
+     "player": "Anthony Davis",
+     "team": "WSH",
+     "opponent": "CHA",
+     "value": 11.0,
+     "detail": "11 rebounds for WSH against CHA",
+     "game_id": "401910091",
+     "field": 177
+    },
+    {
+     "player": "Cedric Coward",
+     "team": "MEM",
+     "opponent": "MIL",
+     "value": 11.0,
+     "detail": "11 rebounds for MEM against MIL",
+     "game_id": "401910090",
+     "field": 177
+    },
+    {
+     "player": "Goga Bitadze",
+     "team": "ORL",
+     "opponent": "PHI",
+     "value": 11.0,
+     "detail": "11 rebounds for ORL against PHI",
+     "game_id": "401910092",
+     "field": 177
+    },
+    {
+     "player": "Joel Embiid",
+     "team": "PHI",
+     "opponent": "ORL",
+     "value": 11.0,
+     "detail": "11 rebounds for PHI against ORL",
+     "game_id": "401910092",
+     "field": 177
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "team": "UTAH",
+     "opponent": "DEN",
+     "value": 11.0,
+     "detail": "11 rebounds for UTAH against DEN",
+     "game_id": "401910096",
+     "field": 177
+    }
+   ]
+  },
+  "nba_assists": {
+   "sport": "NBA",
+   "rows": [
+    {
+     "player": "Kingston Flemings",
+     "team": "ATL",
+     "opponent": "POR",
+     "value": 17.0,
+     "detail": "17 assists for ATL against POR",
+     "game_id": "401910097",
+     "field": 177
+    },
+    {
+     "player": "Deni Avdija",
+     "team": "POR",
+     "opponent": "ATL",
+     "value": 11.0,
+     "detail": "11 assists for POR against ATL",
+     "game_id": "401910097",
+     "field": 177
+    },
+    {
+     "player": "Nikola Jokic",
+     "team": "DEN",
+     "opponent": "UTAH",
      "value": 10.0,
-     "detail": "10 rebounds for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "detail": "10 assists for DEN against UTAH",
+     "game_id": "401910096",
+     "field": 177
     },
     {
-     "player": "Devin Vassell",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 6.0,
-     "detail": "6 rebounds for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "James Harden",
+     "team": "CLE",
+     "opponent": "GS",
+     "value": 9.0,
+     "detail": "9 assists for CLE against GS",
+     "game_id": "401910093",
+     "field": 177
     },
     {
-     "player": "Mitchell Robinson",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 6.0,
-     "detail": "6 rebounds for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Javon Small",
+     "team": "MEM",
+     "opponent": "MIL",
+     "value": 9.0,
+     "detail": "9 assists for MEM against MIL",
+     "game_id": "401910090",
+     "field": 177
     },
     {
-     "player": "Paul George",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 6.0,
-     "detail": "6 rebounds for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Yaxel Lendeborg",
+     "team": "GS",
+     "opponent": "CLE",
+     "value": 9.0,
+     "detail": "9 assists for GS against CLE",
+     "game_id": "401910093",
+     "field": 177
     },
     {
-     "player": "De'Aaron Fox",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 5.0,
-     "detail": "5 rebounds for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "opponent": "PHX",
+     "value": 8.0,
+     "detail": "8 assists for MIN against PHX",
+     "game_id": "401910095",
+     "field": 177
     },
     {
-     "player": "Julian Champagnie",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 5.0,
-     "detail": "5 rebounds for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Cam Spencer",
+     "team": "MEM",
+     "opponent": "MIL",
+     "value": 8.0,
+     "detail": "8 assists for MEM against MIL",
+     "game_id": "401910090",
+     "field": 177
     },
     {
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "opponent": "SA",
-     "value": 5.0,
-     "detail": "5 rebounds for BOS against SA",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "opponent": "UTAH",
+     "value": 8.0,
+     "detail": "8 assists for DEN against UTAH",
+     "game_id": "401910096",
+     "field": 177
     },
     {
-     "player": "Stephon Castle",
-     "team": "SA",
-     "opponent": "BOS",
-     "value": 5.0,
-     "detail": "5 rebounds for SA against BOS",
-     "game_id": "401909456",
-     "field": 22
+     "player": "Coby White",
+     "team": "CHA",
+     "opponent": "WSH",
+     "value": 8.0,
+     "detail": "8 assists for CHA against WSH",
+     "game_id": "401910091",
+     "field": 177
     }
    ]
   }
