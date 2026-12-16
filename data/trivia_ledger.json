@@ -32,7 +32,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-13",
+    "through": "2026-12-14",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -90,7 +90,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-13",
+    "through": "2026-12-14",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -142,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-13",
+    "through": "2026-12-14",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -73863,6 +73863,69 @@
     "attempts": 18.0
    },
    "source": "espn:401873121"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-14",
+   "player": "Cedric Coward",
+   "player_id": "4903027",
+   "team": "MEM",
+   "opponent": "GS",
+   "value": 44.0,
+   "line": {
+    "minutes": 36.0,
+    "points": 44.0,
+    "rebounds": 6.0,
+    "assists": 6.0,
+    "steals": 2.0,
+    "blocks": 0.0,
+    "threes": 4.0,
+    "fgm": 16.0
+   },
+   "source": "espn:401910110"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-14",
+   "player": "Stephen Curry",
+   "player_id": "3975",
+   "team": "GS",
+   "opponent": "MEM",
+   "value": 40.0,
+   "line": {
+    "minutes": 33.0,
+    "points": 40.0,
+    "rebounds": 4.0,
+    "assists": 3.0,
+    "steals": 0.0,
+    "blocks": 1.0,
+    "threes": 8.0,
+    "fgm": 13.0
+   },
+   "source": "espn:401910110"
+  },
+  {
+   "feat": "nba_5_blocks",
+   "sport": "NBA",
+   "date": "2026-12-14",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "team": "LAL",
+   "opponent": "NO",
+   "value": 6.0,
+   "line": {
+    "minutes": 34.0,
+    "points": 10.0,
+    "rebounds": 10.0,
+    "assists": 2.0,
+    "steals": 2.0,
+    "blocks": 6.0,
+    "threes": 0.0,
+    "fgm": 5.0
+   },
+   "source": "espn:401910114"
   }
  ]
 }
