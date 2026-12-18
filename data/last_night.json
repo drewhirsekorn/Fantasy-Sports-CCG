@@ -1,288 +1,193 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "boards": {
   "nba_points": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "Luka Doncic",
-     "team": "LAL",
-     "opponent": "MIN",
-     "value": 42.0,
-     "detail": "42 points in 35 minutes for LAL against MIN",
-     "game_id": "401910129",
-     "field": 302
-    },
-    {
-     "player": "Devin Booker",
-     "team": "PHX",
-     "opponent": "DET",
-     "value": 40.0,
-     "detail": "40 points in 36 minutes for PHX against DET",
-     "game_id": "401910119",
-     "field": 302
-    },
-    {
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "opponent": "WSH",
-     "value": 36.0,
-     "detail": "36 points in 40 minutes for BOS against WSH",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Austin Reaves",
-     "team": "LAL",
-     "opponent": "MIN",
-     "value": 35.0,
-     "detail": "35 points in 39 minutes for LAL against MIN",
-     "game_id": "401910129",
-     "field": 302
-    },
-    {
-     "player": "Cooper Flagg",
-     "team": "DAL",
-     "opponent": "BKN",
-     "value": 35.0,
-     "detail": "35 points in 41 minutes for DAL against BKN",
-     "game_id": "401910122",
-     "field": 302
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "team": "IND",
-     "opponent": "GS",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "ATL",
      "value": 33.0,
-     "detail": "33 points in 30 minutes for IND against GS",
-     "game_id": "401910120",
-     "field": 302
+     "detail": "33 points in 39 minutes for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
     },
     {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "BOS",
-     "value": 31.0,
-     "detail": "31 points in 38 minutes for WSH against BOS",
-     "game_id": "401910117",
-     "field": 302
+     "player": "Nickeil Alexander-Walker",
+     "team": "ATL",
+     "opponent": "DEN",
+     "value": 32.0,
+     "detail": "32 points in 33 minutes for ATL against DEN",
+     "game_id": "401910132",
+     "field": 60
     },
     {
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "opponent": "MEM",
-     "value": 30.0,
-     "detail": "30 points in 38 minutes for MIA against MEM",
-     "game_id": "401910125",
-     "field": 302
-    },
-    {
-     "player": "Ayo Dosunmu",
-     "team": "MIN",
-     "opponent": "LAL",
-     "value": 28.0,
-     "detail": "28 points in 42 minutes for MIN against LAL",
-     "game_id": "401910129",
-     "field": 302
-    },
-    {
-     "player": "Dillon Brooks",
-     "team": "PHX",
-     "opponent": "DET",
-     "value": 28.0,
-     "detail": "28 points in 33 minutes for PHX against DET",
-     "game_id": "401910119",
-     "field": 302
-    }
-   ]
-  },
-  "nba_rebounds": {
-   "sport": "NBA",
-   "rows": [
-    {
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "opponent": "MEM",
-     "value": 20.0,
-     "detail": "20 rebounds for MIA against MEM",
-     "game_id": "401910125",
-     "field": 302
-    },
-    {
-     "player": "Anthony Davis",
-     "team": "WSH",
-     "opponent": "BOS",
-     "value": 19.0,
-     "detail": "19 rebounds for WSH against BOS",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Victor Wembanyama",
-     "team": "SA",
-     "opponent": "TOR",
-     "value": 16.0,
-     "detail": "16 rebounds for SA against TOR",
-     "game_id": "401910123",
-     "field": 302
-    },
-    {
-     "player": "Brandon Miller",
-     "team": "CHA",
-     "opponent": "LAC",
-     "value": 13.0,
-     "detail": "13 rebounds for CHA against LAC",
-     "game_id": "401910118",
-     "field": 302
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "team": "UTAH",
-     "opponent": "CHI",
-     "value": 13.0,
-     "detail": "13 rebounds for UTAH against CHI",
-     "game_id": "401910124",
-     "field": 302
-    },
-    {
-     "player": "Evan Mobley",
-     "team": "CLE",
-     "opponent": "ORL",
-     "value": 12.0,
-     "detail": "12 rebounds for CLE against ORL",
-     "game_id": "401910121",
-     "field": 302
-    },
-    {
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "opponent": "MIN",
-     "value": 12.0,
-     "detail": "12 rebounds for LAL against MIN",
-     "game_id": "401910129",
-     "field": 302
-    },
-    {
-     "player": "Ausar Thompson",
-     "team": "DET",
-     "opponent": "PHX",
-     "value": 11.0,
-     "detail": "11 rebounds for DET against PHX",
-     "game_id": "401910119",
-     "field": 302
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "team": "BKN",
+     "player": "Tyrese Maxey",
+     "team": "PHI",
      "opponent": "DAL",
-     "value": 11.0,
-     "detail": "11 rebounds for BKN against DAL",
-     "game_id": "401910122",
-     "field": 302
+     "value": 31.0,
+     "detail": "31 points in 33 minutes for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
     },
     {
-     "player": "Karl-Anthony Towns",
-     "team": "NY",
-     "opponent": "NO",
-     "value": 11.0,
-     "detail": "11 rebounds for NY against NO",
-     "game_id": "401910126",
-     "field": 302
+     "player": "Joel Embiid",
+     "team": "PHI",
+     "opponent": "DAL",
+     "value": 30.0,
+     "detail": "30 points in 31 minutes for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
+    },
+    {
+     "player": "Nikola Jokic",
+     "team": "DEN",
+     "opponent": "ATL",
+     "value": 29.0,
+     "detail": "29 points in 39 minutes for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Santi Aldama",
+     "team": "DAL",
+     "opponent": "PHI",
+     "value": 23.0,
+     "detail": "23 points in 39 minutes for DAL against PHI",
+     "game_id": "401910131",
+     "field": 60
+    },
+    {
+     "player": "Aaron Nesmith",
+     "team": "IND",
+     "opponent": "POR",
+     "value": 22.0,
+     "detail": "22 points in 33 minutes for IND against POR",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "Deni Avdija",
+     "team": "POR",
+     "opponent": "IND",
+     "value": 22.0,
+     "detail": "22 points in 36 minutes for POR against IND",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "Ja Morant",
+     "team": "POR",
+     "opponent": "IND",
+     "value": 21.0,
+     "detail": "21 points in 36 minutes for POR against IND",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "LeBron James",
+     "team": "PHI",
+     "opponent": "DAL",
+     "value": 21.0,
+     "detail": "21 points in 38 minutes for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
     }
    ]
   },
-  "nba_assists": {
+  "nba_threes": {
    "sport": "NBA",
    "rows": [
     {
-     "player": "LaMelo Ball",
-     "team": "MIN",
-     "opponent": "LAL",
-     "value": 17.0,
-     "detail": "17 assists for MIN against LAL",
-     "game_id": "401910129",
-     "field": 302
+     "player": "Toumani Camara",
+     "team": "POR",
+     "opponent": "IND",
+     "value": 6.0,
+     "detail": "6 threes and 18 points for POR against IND",
+     "game_id": "401910130",
+     "field": 60
     },
     {
-     "player": "Cooper Flagg",
+     "player": "Nickeil Alexander-Walker",
+     "team": "ATL",
+     "opponent": "DEN",
+     "value": 5.0,
+     "detail": "5 threes and 32 points for ATL against DEN",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Tyrese Maxey",
+     "team": "PHI",
+     "opponent": "DAL",
+     "value": 5.0,
+     "detail": "5 threes and 31 points for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
+    },
+    {
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "ATL",
+     "value": 4.0,
+     "detail": "4 threes and 33 points for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Jayson Kent",
+     "team": "POR",
+     "opponent": "IND",
+     "value": 4.0,
+     "detail": "4 threes and 14 points for POR against IND",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "Aaron Nesmith",
+     "team": "IND",
+     "opponent": "POR",
+     "value": 3.0,
+     "detail": "3 threes and 22 points for IND against POR",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "LeBron James",
+     "team": "PHI",
+     "opponent": "DAL",
+     "value": 3.0,
+     "detail": "3 threes and 21 points for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
+    },
+    {
+     "player": "Obi Toppin",
+     "team": "IND",
+     "opponent": "POR",
+     "value": 3.0,
+     "detail": "3 threes and 9 points for IND against POR",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "team": "ATL",
+     "opponent": "DEN",
+     "value": 3.0,
+     "detail": "3 threes and 17 points for ATL against DEN",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Santi Aldama",
      "team": "DAL",
-     "opponent": "BKN",
-     "value": 13.0,
-     "detail": "13 assists for DAL against BKN",
-     "game_id": "401910122",
-     "field": 302
-    },
-    {
-     "player": "Jalen Brunson",
-     "team": "NY",
-     "opponent": "NO",
-     "value": 12.0,
-     "detail": "12 assists for NY against NO",
-     "game_id": "401910126",
-     "field": 302
-    },
-    {
-     "player": "Trae Young",
-     "team": "WSH",
-     "opponent": "BOS",
-     "value": 12.0,
-     "detail": "12 assists for WSH against BOS",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Cam Spencer",
-     "team": "MEM",
-     "opponent": "MIA",
-     "value": 11.0,
-     "detail": "11 assists for MEM against MIA",
-     "game_id": "401910125",
-     "field": 302
-    },
-    {
-     "player": "Tre Jones",
-     "team": "CHI",
-     "opponent": "UTAH",
-     "value": 11.0,
-     "detail": "11 assists for CHI against UTAH",
-     "game_id": "401910124",
-     "field": 302
-    },
-    {
-     "player": "Davion Mitchell",
-     "team": "MIA",
-     "opponent": "MEM",
-     "value": 10.0,
-     "detail": "10 assists for MIA against MEM",
-     "game_id": "401910125",
-     "field": 302
-    },
-    {
-     "player": "Jamal Shead",
-     "team": "TOR",
-     "opponent": "SA",
-     "value": 8.0,
-     "detail": "8 assists for TOR against SA",
-     "game_id": "401910123",
-     "field": 302
-    },
-    {
-     "player": "Mike Conley",
-     "team": "BOS",
-     "opponent": "WSH",
-     "value": 8.0,
-     "detail": "8 assists for BOS against WSH",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Stephon Castle",
-     "team": "SA",
-     "opponent": "TOR",
-     "value": 8.0,
-     "detail": "8 assists for SA against TOR",
-     "game_id": "401910123",
-     "field": 302
+     "opponent": "PHI",
+     "value": 3.0,
+     "detail": "3 threes and 23 points for DAL against PHI",
+     "game_id": "401910131",
+     "field": 60
     }
    ]
   },
@@ -290,94 +195,284 @@
    "sport": "NBA",
    "rows": [
     {
-     "player": "Victor Wembanyama",
-     "team": "SA",
-     "opponent": "TOR",
-     "value": 8.0,
-     "detail": "8 blocks for SA against TOR",
-     "game_id": "401910123",
-     "field": 302
-    },
-    {
-     "player": "Aday Mara",
-     "team": "OKC",
-     "opponent": "SAC",
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "opponent": "IND",
      "value": 5.0,
-     "detail": "5 blocks for OKC against SAC",
-     "game_id": "401910127",
-     "field": 302
+     "detail": "5 blocks for POR against IND",
+     "game_id": "401910130",
+     "field": 60
     },
     {
-     "player": "Mitchell Robinson",
-     "team": "BOS",
-     "opponent": "WSH",
-     "value": 4.0,
-     "detail": "4 blocks for BOS against WSH",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "opponent": "WSH",
-     "value": 4.0,
-     "detail": "4 blocks for BOS against WSH",
-     "game_id": "401910117",
-     "field": 302
-    },
-    {
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "opponent": "MIN",
-     "value": 4.0,
-     "detail": "4 blocks for LAL against MIN",
-     "game_id": "401910129",
-     "field": 302
-    },
-    {
-     "player": "Baba Miller",
-     "team": "LAC",
-     "opponent": "CHA",
+     "player": "Onyeka Okongwu",
+     "team": "ATL",
+     "opponent": "DEN",
      "value": 3.0,
-     "detail": "3 blocks for LAC against CHA",
-     "game_id": "401910118",
-     "field": 302
+     "detail": "3 blocks for ATL against DEN",
+     "game_id": "401910132",
+     "field": 60
     },
     {
-     "player": "Jaren Jackson Jr.",
-     "team": "UTAH",
-     "opponent": "CHI",
+     "player": "Zuby Ejiofor",
+     "team": "ATL",
+     "opponent": "DEN",
      "value": 3.0,
-     "detail": "3 blocks for UTAH against CHI",
-     "game_id": "401910124",
-     "field": 302
+     "detail": "3 blocks for ATL against DEN",
+     "game_id": "401910132",
+     "field": 60
     },
     {
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "opponent": "CHA",
-     "value": 2.0,
-     "detail": "2 blocks for LAC against CHA",
-     "game_id": "401910118",
-     "field": 302
-    },
-    {
-     "player": "Daniel Gafford",
+     "player": "Cooper Flagg",
      "team": "DAL",
-     "opponent": "BKN",
+     "opponent": "PHI",
      "value": 2.0,
-     "detail": "2 blocks for DAL against BKN",
-     "game_id": "401910122",
-     "field": 302
+     "detail": "2 blocks for DAL against PHI",
+     "game_id": "401910131",
+     "field": 60
     },
     {
-     "player": "Derik Queen",
-     "team": "NO",
-     "opponent": "NY",
+     "player": "Dominick Barlow",
+     "team": "PHI",
+     "opponent": "DAL",
      "value": 2.0,
-     "detail": "2 blocks for NO against NY",
-     "game_id": "401910126",
-     "field": 302
+     "detail": "2 blocks for PHI against DAL",
+     "game_id": "401910131",
+     "field": 60
+    },
+    {
+     "player": "Trevon Brazile",
+     "team": "DEN",
+     "opponent": "ATL",
+     "value": 2.0,
+     "detail": "2 blocks for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "DeMar DeRozan",
+     "team": "DEN",
+     "opponent": "ATL",
+     "value": 1.0,
+     "detail": "1 blocks for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Jalen Slawson",
+     "team": "IND",
+     "opponent": "POR",
+     "value": 1.0,
+     "detail": "1 blocks for IND against POR",
+     "game_id": "401910130",
+     "field": 60
+    },
+    {
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "opponent": "ATL",
+     "value": 1.0,
+     "detail": "1 blocks for DEN against ATL",
+     "game_id": "401910132",
+     "field": 60
+    },
+    {
+     "player": "Jay Huff",
+     "team": "IND",
+     "opponent": "POR",
+     "value": 1.0,
+     "detail": "1 blocks for IND against POR",
+     "game_id": "401910130",
+     "field": 60
+    }
+   ]
+  },
+  "nfl_rec_yards": {
+   "sport": "NFL",
+   "rows": [
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 113.0,
+     "detail": "113 yards on 7 catches for SF against LAC",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Mike Evans",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 106.0,
+     "detail": "106 yards on 5 catches for SF against LAC",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Quentin Johnston",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 62.0,
+     "detail": "62 yards on 6 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Charlie Kolar",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 52.0,
+     "detail": "52 yards on 5 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 51.0,
+     "detail": "51 yards on 4 catches for SF against LAC",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "David Njoku",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 48.0,
+     "detail": "48 yards on 4 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Derius Davis",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 44.0,
+     "detail": "44 yards on 4 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 38.0,
+     "detail": "38 yards on 4 catches for SF against LAC",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Ladd McConkey",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 33.0,
+     "detail": "33 yards on 3 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    },
+    {
+     "player": "Omarion Hampton",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 22.0,
+     "detail": "22 yards on 4 catches for LAC against SF",
+     "game_id": "401873124",
+     "field": 18
+    }
+   ]
+  },
+  "nfl_tackles": {
+   "sport": "NFL",
+   "rows": [
+    {
+     "player": "Marlowe Wax",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 12.0,
+     "detail": "12 tackles for LAC against SF",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Elijah Molden",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 10.0,
+     "detail": "10 tackles for LAC against SF",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Del'Shawn Phillips",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 8.0,
+     "detail": "8 tackles for LAC against SF",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Marques Sigle",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 8.0,
+     "detail": "8 tackles for SF against LAC",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Dre Greenlaw",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 6.0,
+     "detail": "6 tackles for SF against LAC",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Renardo Green",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 6.0,
+     "detail": "6 tackles for SF against LAC",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Teair Tart",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 6.0,
+     "detail": "6 tackles for LAC against SF",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Tony Jefferson",
+     "team": "LAC",
+     "opponent": "SF",
+     "value": 6.0,
+     "detail": "6 tackles for LAC against SF",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Jaden Dugger",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 5.0,
+     "detail": "5 tackles for SF against LAC",
+     "game_id": "401873124",
+     "field": 43
+    },
+    {
+     "player": "Ji'Ayir Brown",
+     "team": "SF",
+     "opponent": "LAC",
+     "value": 5.0,
+     "detail": "5 tackles for SF against LAC",
+     "game_id": "401873124",
+     "field": 43
     }
    ]
   }
