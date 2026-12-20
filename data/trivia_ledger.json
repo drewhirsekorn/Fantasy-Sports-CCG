@@ -32,7 +32,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-18",
+    "through": "2026-12-19",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -90,7 +90,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-18",
+    "through": "2026-12-19",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -142,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-18",
+    "through": "2026-12-19",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -74094,6 +74094,87 @@
     "fgm": 9.0
    },
    "source": "espn:401910144"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-19",
+   "player": "Cooper Flagg",
+   "player_id": "5041939",
+   "team": "DAL",
+   "opponent": "CHI",
+   "value": 48.0,
+   "line": {
+    "minutes": 33.0,
+    "points": 48.0,
+    "rebounds": 7.0,
+    "assists": 8.0,
+    "steals": 3.0,
+    "blocks": 2.0,
+    "threes": 2.0,
+    "fgm": 18.0
+   },
+   "source": "espn:401910147"
+  },
+  {
+   "feat": "nba_5_blocks",
+   "sport": "NBA",
+   "date": "2026-12-19",
+   "player": "Ryan Kalkbrenner",
+   "player_id": "4576060",
+   "team": "CHA",
+   "opponent": "POR",
+   "value": 5.0,
+   "line": {
+    "minutes": 17.0,
+    "points": 4.0,
+    "rebounds": 6.0,
+    "assists": 0.0,
+    "steals": 1.0,
+    "blocks": 5.0,
+    "threes": 0.0,
+    "fgm": 2.0
+   },
+   "source": "espn:401910145"
+  },
+  {
+   "feat": "nba_6_steals",
+   "sport": "NBA",
+   "date": "2026-12-19",
+   "player": "Grayson Allen",
+   "player_id": "3135045",
+   "team": "CHA",
+   "opponent": "POR",
+   "value": 6.0,
+   "line": {
+    "minutes": 39.0,
+    "points": 8.0,
+    "rebounds": 4.0,
+    "assists": 2.0,
+    "steals": 6.0,
+    "blocks": 0.0,
+    "threes": 0.0,
+    "fgm": 4.0
+   },
+   "source": "espn:401910145"
+  },
+  {
+   "feat": "nfl_4_pass_td",
+   "sport": "NFL",
+   "date": "2026-12-19",
+   "player": "Josh Allen",
+   "player_id": "3918298",
+   "team": "BUF",
+   "opponent": "CHI",
+   "value": 4.0,
+   "line": {
+    "pass_yards": 296.0,
+    "pass_td": 4.0,
+    "interceptions": 1.0,
+    "completions": 17.0,
+    "attempts": 28.0
+   },
+   "source": "espn:401873126"
   }
  ]
 }
