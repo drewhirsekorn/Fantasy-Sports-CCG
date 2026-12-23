@@ -32,7 +32,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-21",
+    "through": "2026-12-22",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -90,7 +90,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-21",
+    "through": "2026-12-22",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -142,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-21",
+    "through": "2026-12-22",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -74371,6 +74371,27 @@
     "fgm": 1.0
    },
    "source": "espn:401910168"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-22",
+   "player": "Immanuel Quickley",
+   "player_id": "4395724",
+   "team": "TOR",
+   "opponent": "WSH",
+   "value": 40.0,
+   "line": {
+    "minutes": 35.0,
+    "points": 40.0,
+    "rebounds": 3.0,
+    "assists": 6.0,
+    "steals": 2.0,
+    "blocks": 0.0,
+    "threes": 4.0,
+    "fgm": 10.0
+   },
+   "source": "espn:401910169"
   }
  ]
 }
