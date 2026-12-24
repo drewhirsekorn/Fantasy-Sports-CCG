@@ -1,72 +1,72 @@
 {
  "version": 1,
- "date": "2026-12-23",
- "stamp": "3e7a294aa158",
- "source_date": "2026-12-22",
- "opens": "2026-12-23T07:00:00-05:00",
+ "date": "2026-12-24",
+ "stamp": "868da3cfb8cb",
+ "source_date": "2026-12-23",
+ "opens": "2026-12-24T07:00:00-05:00",
  "questions": [
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 61 players.",
-   "prompt": "Who scored the most in the NBA last night?",
+   "setup": "Last night's box scores list 343 players.",
+   "prompt": "Who made the most three-pointers in the NBA last night?",
    "options": [
-    "Duncan Robinson",
-    "Immanuel Quickley",
-    "Cooper Flagg",
-    "Daniss Jenkins"
+    "Buddy Hield",
+    "Jamal Murray",
+    "Naz Reid",
+    "Nate Bittle"
    ],
    "answer": 1,
-   "explain": "Immanuel Quickley \u2014 40 points in 35 minutes for TOR against WSH.",
+   "explain": "Jamal Murray \u2014 8 threes and 39 points for DEN against LAL.",
    "links": [
     {
-     "label": "December 22, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910169"
+     "label": "December 23, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910184"
     }
    ],
-   "id": "2026-12-23-1"
+   "id": "2026-12-24-1"
   },
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 61 players.",
+   "setup": "Last night's box scores list 343 players.",
    "prompt": "Who had the most assists in the NBA last night?",
    "options": [
-    "Trae Young",
-    "Brandin Podziemski",
-    "Isaiah Joe",
-    "Ausar Thompson"
+    "Davion Mitchell",
+    "Darius Acuff Jr.",
+    "Keyonte George",
+    "Deni Avdija"
    ],
-   "answer": 3,
-   "explain": "Ausar Thompson \u2014 13 assists for DET against OKC.",
+   "answer": 2,
+   "explain": "Keyonte George \u2014 17 assists for UTAH against NY.",
    "links": [
     {
-     "label": "December 22, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910170"
+     "label": "December 23, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910178"
     }
    ],
-   "id": "2026-12-23-2"
+   "id": "2026-12-24-2"
   },
   {
    "kind": "led_the_night",
    "sport": "NBA",
-   "setup": "Last night's box scores list 61 players.",
+   "setup": "Last night's box scores list 343 players.",
    "prompt": "Who grabbed the most rebounds in the NBA last night?",
    "options": [
-    "Cooper Flagg",
-    "AJ Dybantsa",
-    "Charles Bassey",
-    "Anthony Davis"
+    "Max Strus",
+    "Neemias Queta",
+    "Kel'el Ware",
+    "Victor Wembanyama"
    ],
-   "answer": 3,
-   "explain": "Anthony Davis \u2014 16 rebounds for WSH against TOR.",
+   "answer": 2,
+   "explain": "Kel'el Ware \u2014 19 rebounds for MIL against MIN.",
    "links": [
     {
-     "label": "December 22, 2026 box score",
-     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910169"
+     "label": "December 23, 2026 box score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401910181"
     }
    ],
-   "id": "2026-12-23-3"
+   "id": "2026-12-24-3"
   }
  ],
  "coverage": {
@@ -101,7 +101,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-22",
+    "through": "2026-12-23",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -159,7 +159,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-22",
+    "through": "2026-12-23",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -211,7 +211,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-22",
+    "through": "2026-12-23",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -229,6 +229,6 @@
    }
   ]
  },
- "built_at": "2026-12-23T17:47:03Z",
- "closes": "2026-12-24T07:00:00-05:00"
+ "built_at": "2026-12-24T17:35:52Z",
+ "closes": "2026-12-25T07:00:00-05:00"
 }
