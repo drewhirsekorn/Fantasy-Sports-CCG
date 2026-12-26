@@ -32,7 +32,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-24",
+    "through": "2026-12-25",
     "feats": [
      "mlb_12_k",
      "mlb_15_k",
@@ -90,7 +90,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-24",
+    "through": "2026-12-25",
     "feats": [
      "nba_10_threes",
      "nba_20_assists",
@@ -142,7 +142,7 @@
    },
    {
     "from": "2026-12-02",
-    "through": "2026-12-24",
+    "through": "2026-12-25",
     "feats": [
      "nfl_150_rec_yards",
      "nfl_150_rush_yards",
@@ -74392,6 +74392,27 @@
     "fgm": 10.0
    },
    "source": "espn:401910169"
+  },
+  {
+   "feat": "nba_40_points",
+   "sport": "NBA",
+   "date": "2026-12-25",
+   "player": "Victor Wembanyama",
+   "player_id": "5104157",
+   "team": "SA",
+   "opponent": "NY",
+   "value": 41.0,
+   "line": {
+    "minutes": 35.0,
+    "points": 41.0,
+    "rebounds": 13.0,
+    "assists": 0.0,
+    "steals": 2.0,
+    "blocks": 2.0,
+    "threes": 2.0,
+    "fgm": 10.0
+   },
+   "source": "espn:401909097"
   }
  ]
 }
